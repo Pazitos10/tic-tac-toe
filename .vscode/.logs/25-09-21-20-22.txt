@@ -1,0 +1,32 @@
+
+20:27:51 000:000 > c
+20:27:51 000:001 > co
+20:27:52 000:002 > cor
+20:27:52 000:003 > corr
+20:27:52 000:004 > corro
+20:27:53 000:004 > corroi
+20:27:53 000:005 > corroig
+20:27:53 000:006 > corroige
+20:27:53 000:008 > corroige p
+20:27:54 000:009 > corroige po
+20:27:54 000:010 > corroige pos
+20:27:54 000:011 > corroige posi
+20:27:54 000:012 > corroige posic
+20:27:54 000:013 > corroige posici
+20:27:54 000:014 > corroige posicio
+20:27:54 000:015 > corroige posicion
+20:27:56 000:017 > corroige posicion t
+20:27:56 000:018 > corroige posicion te
+20:27:56 000:019 > corroige posicion tex
+20:27:56 000:020 > corroige posicion text
+20:27:57 000:021 > corroige posicion texto
+20:27:57 000:023 > corroige posicion texto a
+20:27:57 000:024 > corroige posicion texto as
+20:27:57 000:025 > corroige posicion texto ast
+20:27:58 000:026 > corroige posicion texto astr
+20:27:58 000:027 > corroige posicion texto astro
+20:27:58 000:028 > corroige posicion texto astron
+20:27:58 000:029 > corroige posicion texto astrona
+20:27:59 000:030 > corroige posicion texto astronau
+20:27:59 000:031 > corroige posicion texto astronaut
+20:27:59 000:032 > corroige posicion texto astronauta
