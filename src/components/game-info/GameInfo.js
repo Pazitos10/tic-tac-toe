@@ -1,5 +1,7 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
+import Player2 from '../../assets/images/astronauta-2-amarillo.webp'
+import Player3 from '../../assets/images/astronauta-2-naranja.webp'
+import Luchador from '../../assets/images/luchador.png'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
@@ -16,7 +18,7 @@ const GameInfo = ({ status, winner, xIsNext }) => {
       )}
       <div className='friends'>
         <img src={Player1}/>
-        <img src={Player2}/>
+        <img src={Luchador}/>
       </div>
           </section>
 
