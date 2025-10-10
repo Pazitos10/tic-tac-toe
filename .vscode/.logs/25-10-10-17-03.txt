@@ -1,0 +1,11 @@
+25-10-10 17:03 Session started
+----------------------------------------
+17:05:49 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:05:52 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:07:04 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
