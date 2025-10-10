@@ -62,3 +62,42 @@
   display: flex;
   justify-content: center;
 }
+17:25:11 168:000 > margin-bottom: 1rem;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+ position: relative;
+}
+
+.game-information a {
+  display: flex;
+  justify-content: center;
+17:25:41 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:25:45 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+17:25:47 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+17:26:33 001:053 > -
+17:26:35 001:054 > -n
+17:26:36 001:041 > astronauta-2-naranja.webp
