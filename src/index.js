@@ -64,15 +64,15 @@ class Game extends React.Component {
           <h1>Tic Tac Toe</h1>
         </div>
         <section className="game">
+            <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
           <GameInfo
             status={status}
             winner={winner}
             xIsNext={this.state.xIsNext}
-          />
-          <Board
-            squares={current.squares}
-            onClick={(i) => this.handleClick(i)}
-            jumpTo={(i) => this.jumpTo(i)}
           />
         </section>
       </React.Fragment>
