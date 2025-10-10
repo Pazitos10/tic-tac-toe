@@ -9,3 +9,15 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+17:10:41 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+17:11:48 Document switched to: /home/sebapazoss/Documentos/universidad/repos/experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:12:32 328:014 > rgb(255, 225, 0)
