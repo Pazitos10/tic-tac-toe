@@ -1,0 +1,4 @@
+25-10-10 14:13 Session started
+----------------------------------------
+14:20:46 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\package.json
+----------------------------------------
