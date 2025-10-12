@@ -350,3 +350,36 @@ export default GameInfo;
 ----------------------------------------
 09:25:32 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
 ----------------------------------------
+09:27:30 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:31:27 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\.vscode\.logs\25-10-12-08-50.txt
+----------------------------------------
+09:31:43 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:31:47 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:31:53 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+09:32:02 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:32:43 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:33:32 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+09:33:49 001:053 > -
+09:33:49 001:053 > --
+09:33:49 001:054 > --n
+09:33:49 001:054 > --nn
+09:33:49 001:055 > --nna
+09:33:49 001:055 > --nnaa
+09:33:50 001:056 > --nnaar
+09:33:50 001:056 > --nnaarr
+09:33:50 001:057 > --nnaarraa
+09:33:50 001:057 > --nnaarra
+09:33:50 001:058 > --nnaarraan
+09:33:50 001:058 > --nnaarraann
+09:33:50 001:059 > --nnaarraannj
+09:33:50 001:059 > --nnaarraannjj
+09:33:53 001:041 > astronauta-2-naranja.webp
+09:33:53 001:041 > astronauta-2-naranja.webp
