@@ -1,5 +1,5 @@
-import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
+import Player1 from "../../assets/images/astronauta-1.webp";
+import Player2 from "../../assets/images/astronauta-2.webp";
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
@@ -8,17 +8,22 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <h3 className="player-x">It's your turn, player X</h3>
       ) : !xIsNext && !winner ? (
         <h3 className="player-o">Now you, player O! </h3>
-      ) : winner && status === 'Winner: X' ? (
+      ) : winner && status === "Winner: X" ? (
         <h3 className="player-x">Nice! I won! </h3>
       ) : (
         <h3 className="player-o">Wohoo! I made it!</h3>
       )}
-      <div className='friends'>
-        <img src={Player1}/>
-        <img src={Player2}/>
+      <div className="friends">
+        <img src={Player1} />
+        <img src={Player2} />
+      </div>
+      <div className="rules-container">
+        <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">
+          <button className="rules">Reglas del juego</button>
+        </a>
       </div>
     </section>
-  )
-}
+  );
+};
 
-export default GameInfo
+export default GameInfo;

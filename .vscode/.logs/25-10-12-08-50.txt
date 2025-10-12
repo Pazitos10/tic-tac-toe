@@ -201,3 +201,152 @@ root.render(
 09:07:47 328:014 > rgb(255, 238, 0)
 09:07:47 328:014 > rgb(166, 156, 13)
 09:08:57 328:013 > rgb(255,234,61)
+09:09:43 328:000 > background: rgb(255,234,61);
+09:13:50 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+09:15:21 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:16:19 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:16:30 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:16:33 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:16:35 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:16:39 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:16:46 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:16:54 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:16:59 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:17:12 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:17:16 020:004 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+09:17:25 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:17:35 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:17:37 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+09:18:33 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+
+09:18:43 019:073 > R
+09:18:43 019:074 > Re
+09:18:43 019:075 > Reg
+09:18:43 019:076 > Regl
+09:18:43 019:077 > Regla
+09:18:44 019:078 > Reglas
+09:18:44 019:080 > Reglas d
+09:18:44 019:081 > Reglas de
+09:18:44 019:082 > Reglas del
+09:18:45 019:084 > Reglas del j
+09:18:45 019:085 > Reglas del ju
+09:18:46 019:086 > Reglas del jue
+09:18:46 019:087 > Reglas del jueg
+09:18:46 019:088 > Reglas del juego
+09:18:55 019:014 > Reglas del juego"
+09:18:58 019:063 > Reglas del juego""
+09:19:26 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+09:19:27 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:19:54 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:19:58 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:20:02 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:20:15 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+09:20:22 026:023 > ;
+
+09:20:22 024:001 > ;
+
+09:20:22 023:003 > ;
+
+09:20:22 015:029 > "
+09:20:22 015:021 > ""
+
+09:20:22 010:041 > "
+09:20:22 010:031 > ""
+09:20:22 001:058 > ";
+
+09:20:22 001:020 > "
+09:20:22 000:058 > ";
+
+09:20:22 000:020 > "
+09:20:27 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:20:28 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:20:30 020:016 > className="restart"
+
+09:20:32 020:027 > r
+09:20:32 020:028 > ru
+09:20:32 020:029 > rul
+09:20:32 020:030 > rule
+09:20:33 020:031 > rules
+09:21:23 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:21:49 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:22:03 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+09:22:04 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:22:09 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+09:22:15 076:010 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">
+        <button className="rules">Reglas del juego</button>
+      </a>
+09:22:57 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:24:12 021:009 > >
+      </div
+09:24:12 019:009 > <a
+09:24:12 019:008 > me="rules-container">
+09:24:12 019:007 > div classN
+09:24:33 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:24:46 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:24:48 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+09:24:51 000:000 > import Player1 from "../../assets/images/astronauta-1.webp";
+import Player2 from "../../assets/images/astronauta-2.webp";
+
+const GameInfo = ({ status, winner, xIsNext }) => {
+  return (
+    <section className="game-information">
+      {xIsNext && !winner ? (
+        <h3 className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 className="player-o">Now you, player O! </h3>
+      ) : winner && status === "Winner: X" ? (
+        <h3 className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 className="player-o">Wohoo! I made it!</h3>
+      )}
+      <div className="friends">
+        <img src={Player1} />
+        <img src={Player2} />
+      </div>
+      <div className="rules-container">
+        <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">
+          <button className="rules">Reglas del juego</button>
+        </a>
+      </div>
+    </section>
+  );
+};
+
+export default GameInfo;
+09:25:18 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+09:25:19 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+09:25:32 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
