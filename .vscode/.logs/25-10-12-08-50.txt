@@ -1,0 +1,106 @@
+25-10-12 08:50 Session started
+----------------------------------------
+08:50:50 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+08:51:00 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.css
+----------------------------------------
+08:51:01 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+08:52:00 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\public\index.html
+----------------------------------------
+08:53:36 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
+08:53:50 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+
+08:54:17 088:010 > ;
+
+08:54:17 083:065 > ;
+08:54:17 083:062 > ;"
+08:54:17 083:057 > ;""
+
+08:54:17 079:005 > ;
+
+08:54:17 057:065 > ;
+08:54:17 057:063 > ;"
+08:54:17 057:061 > ;""
+08:54:17 057:057 > ;"""
+08:54:17 057:055 > ;""""
+08:54:17 057:029 > ;"""""
+08:54:17 057:015 > ;""""""
+
+08:54:17 055:034 > ;
+08:54:17 055:024 > ;"
+08:54:17 055:015 > ;""
+
+08:54:17 053:014 > ;
+
+08:54:17 052:051 > ;
+
+08:54:17 051:050 > ;
+
+08:54:17 050:038 > ;
+
+08:54:17 046:006 > ;
+
+08:54:17 042:021 > ;
+
+08:54:17 038:006 > ;
+08:54:17 029:046 > ";
+
+08:54:17 029:044 > "
+08:54:17 029:040 > ""
+08:54:17 029:038 > """
+
+08:54:17 027:012 > ;
+
+08:54:17 025:043 > ;
+
+08:54:17 024:047 > ;
+
+08:54:17 023:074 > ;
+
+08:54:17 019:005 > ;
+
+08:54:17 010:016 > ;
+08:54:17 006:053 > ";
+
+08:54:17 006:021 > "
+08:54:17 005:043 > ";
+
+08:54:17 005:018 > "
+08:54:17 004:054 > ";
+
+08:54:17 004:028 > "
+08:54:17 002:019 > ";
+
+08:54:17 002:007 > "
+08:54:17 001:038 > ";
+
+08:54:17 001:021 > "
+08:54:17 000:024 > ";
+
+08:54:17 000:018 > "
+08:54:55 000:000 > Refactor Game component in index.js for improved readability and consistency
+
+- Updated import statements to use double quotes for consistency.
+- Added missing semicolons for better code style.
+- Improved formatting and indentation for better readability.
+- Ensured consistent use of string literals in the Game component.
+
+08:55:32 001:000 > T
+08:55:33 001:001 > T2
+08:55:33 001:002 > T2.
+08:55:34 001:003 > T2.A
+08:55:35 001:004 > T2.A1
+08:56:05 001:000 > intercambiar la sección de astronautas con la sección del tablero.
+08:56:08 001:000 > I
+08:56:21 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\.vscode\.logs\25-10-10-14-38.txt
+----------------------------------------
+08:56:35 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\.vscode\.logs\25-10-12-08-50.txt
+----------------------------------------
+08:56:37 Document switched to: c:\Users\rafae\Development\experimento\tic-tac-toe\src\index.js
+----------------------------------------
