@@ -15,3 +15,47 @@
 01:32:16 073:014 > winner={winner}
 01:32:16 072:014 > status={status}
 01:32:17 071:014 > <GameInfo
+01:40:57 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+01:44:08 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+01:44:38 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-13-01-01.txt
+----------------------------------------
+01:45:52 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+01:48:31 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\README.md
+----------------------------------------
+01:49:09 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+02:03:38 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+02:05:42 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+02:05:54 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+
+02:07:16 328:014 > y
+02:07:17 328:015 > ye
+02:07:17 328:016 > yel
+02:07:17 328:017 > yell
+02:07:17 328:018 > yello
+02:07:17 328:019 > yellow
+02:07:18 328:014 > yellow
+02:07:44 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+02:08:41 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
