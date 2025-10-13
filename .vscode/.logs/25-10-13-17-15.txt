@@ -992,3 +992,21 @@ h1 {
 18:32:25 078:008 > <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
           Reglas del juego
         </a>
+18:33:42 072:000 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+        </section>
+        <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
+          Reglas del juego
+        </a>
+18:33:48 072:000 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+        </section>
+        <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
+          Reglas del juego
+        </a>
