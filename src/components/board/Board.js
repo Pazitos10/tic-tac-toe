@@ -6,6 +6,7 @@ const Board = ({ squares, onClick, jumpTo }) => {
   }
   return (
     <section className="game-section">
+      
       <section className="game-board">
         <section className="board-row">
           {renderSquare(0)}
@@ -26,7 +27,9 @@ const Board = ({ squares, onClick, jumpTo }) => {
       <button className="restart" onClick={() => jumpTo(0)}>
         Restart the game
       </button>
+    
     </section>
+ 
   )
 }
 

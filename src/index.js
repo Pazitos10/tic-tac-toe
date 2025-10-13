@@ -70,12 +70,15 @@ class Game extends React.Component {
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
-            <GameInfo
+          <GameInfo
             status={status}
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
         </section>
+        <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
+          Reglas del juego
+        </a>
       </React.Fragment>
     )
   }

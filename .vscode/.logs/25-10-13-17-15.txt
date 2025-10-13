@@ -772,3 +772,223 @@ h1 {
 
 .title .shadow {
   background: #ffeb3d; /*  */
+18:01:57 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+
+18:02:19 078:008 > f
+18:02:19 078:009 > ff
+18:02:19 078:010 > ffo
+18:02:20 078:009 > ffoo
+18:02:21 078:010 > ffooo
+18:02:21 078:011 > ffooot
+18:02:21 078:012 > ffooote
+18:02:21 078:013 > ffoooter
+18:02:37 135:000 > },
+"geminicodeassist.inlineSuggestions.enableAuto": false
+18:02:53 078:008 > s
+18:02:53 078:009 > se
+18:02:53 078:010 > sec
+18:02:54 078:011 > sect
+18:02:54 078:008 > section
+18:03:28 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:03:31 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:03:58 078:008 > <section className="game">
+18:03:58 078:034 > </section>
+18:04:04 078:009 > F
+18:04:04 078:013 > FF
+18:04:05 078:010 > FFo
+18:04:05 078:015 > FFoo
+18:04:05 078:011 > FFooo
+18:04:05 078:017 > FFoooo
+18:04:05 078:012 > FFoooot
+18:04:05 078:019 > FFoooott
+18:04:05 078:013 > FFooootte
+18:04:05 078:021 > FFoooottee
+18:04:05 078:014 > FFooootteer
+18:04:06 078:023 > FFooootteerr
+18:04:06 078:009 > footer
+18:04:06 078:018 > f
+18:04:15 078:016 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+18:04:53 079:019 > https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os.
+18:06:09 079:010 > <a href=https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os.><button>Texto_del_boton</button></a></footer>
+
+18:06:09 079:018 > ”
+18:06:10 079:219 > ””
+18:06:10 079:019 > http://una_url_valida_aqui
+
+18:06:17 078:015 > >
+18:06:21 078:017 > > b
+18:06:21 078:018 > > bu
+18:06:22 078:019 > > but
+18:06:22 078:020 > > butt
+18:06:22 078:021 > > butto
+18:06:22 078:022 > > button
+18:06:29 078:016 > <footer>
+18:06:35 078:024 > </footer>
+18:06:37 078:017 > B
+18:06:37 078:021 > BB
+18:06:38 078:018 > BBu
+18:06:38 078:023 > BBuu
+18:06:38 078:019 > BBuut
+18:06:38 078:025 > BBuutt
+18:06:39 078:020 > BBuuttt
+18:06:39 078:027 > BBuutttt
+18:06:39 078:021 > BBuutttto
+18:06:39 078:029 > BBuuttttoo
+18:06:39 078:022 > BBuuttttoon
+18:06:39 078:031 > BBuuttttoonn
+18:06:39 078:017 > button
+18:06:39 078:026 > b
+18:06:47 078:025 > b h
+18:06:47 078:026 > b ho
+18:06:47 078:027 > b hol
+18:06:47 078:028 > b hola
+18:07:13 078:023 > b hola>
+18:07:14 078:025 > b hola>R
+18:07:14 078:026 > b hola>Re
+18:07:15 078:027 > b hola>Reg
+18:07:15 078:028 > b hola>Regl
+18:07:15 078:029 > b hola>Regla
+18:07:15 078:030 > b hola>Reglas
+18:07:42 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+18:08:04 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:08:12 078:024 > b hola>Reglas  c
+18:08:12 078:025 > b hola>Reglas  cl
+18:08:13 078:026 > b hola>Reglas  cla
+18:08:13 078:027 > b hola>Reglas  clas
+18:08:13 078:028 > b hola>Reglas  class
+18:08:14 078:024 > class name {
+          constructor(parameters) {
+            
+          }
+        }
+18:08:16 078:024 > class
+18:08:17 078:030 > ""
+18:08:17 078:031 > "
+18:08:18 078:031 > ""
+18:08:19 078:031 > .rules-container
+18:08:28 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+18:08:31 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:08:37 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+18:08:55 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:09:03 078:029 > =
+18:09:16 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+
+18:09:46 381:019 > s
+18:09:48 381:019 > ss
+18:09:50 381:019 > none
+18:09:57 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+
+18:09:59 078:046 > d
+18:10:00 078:047 > de
+18:10:00 078:048 > del
+18:10:00 078:050 > del j
+18:10:00 078:051 > del ju
+18:10:00 078:052 > del jue
+18:10:00 078:053 > del jueg
+18:10:01 078:054 > del juego
+18:10:40 077:010 > <button class="rules"> Reglas del juego </button>
+18:10:52 072:010 > <button class="rules"> Reglas del juego </button>
+18:11:06 078:008 > <button class="rules"> Reglas del juego </button>
+18:11:19 076:012 > <button class="rules"> Reglas del juego </button>
+18:11:30 072:005 > <button class="rules"> Reglas del juego </button>
+18:11:49 079:008 > <button class="rules"> Reglas del juego </button>
+18:11:56 080:008 > <button class="rules"> Reglas del juego </button>
+
+18:12:23 080:032 > h
+18:12:24 080:033 > hr
+18:12:24 080:034 > hre
+18:12:25 080:035 > href
+18:12:26 080:036 > href=
+18:12:50 080:036 > href==
+18:12:51 080:037 > ""
+18:12:51 080:038 > "
+18:12:53 080:038 > https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os.
+18:13:25 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+
+18:13:29 375:016 > 0
+18:14:03 373:001 > display: flex;
+18:14:05 376:002 > position: relative;
+18:15:12 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:15:45 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+18:15:50 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+18:15:52 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:16:00 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:16:07 028:006 > display: flex;
+18:16:08 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:16:13 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:16:14 028:006 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:16:31 008:006 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:16:35 009:038 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:16:41 029:006 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:16:45 030:014 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:16:50 031:004 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+
+18:16:52 031:004 > s
+18:16:52 031:005 > se
+18:16:52 031:006 > sec
+18:16:53 031:007 > sect
+18:16:53 031:004 > section
+18:17:05 031:004 >  s
+18:17:05 031:005 >  se
+18:17:06 031:006 >  sec
+18:17:18 031:004 >  sec<
+18:17:20 031:005 >  sec<&
+18:17:22 031:005 >  sec<&?
+18:17:22 031:005 >  sec<&?/
+18:17:23 031:006 >  sec<&?/s
+18:17:23 031:007 >  sec<&?/se
+18:17:23 031:008 >  sec<&?/sec
+18:17:23 031:009 >  sec<&?/sect
+18:17:24 031:006 > section
+18:17:26 031:013 >  >
+18:17:30 031:016 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:17:33 031:266 > </section>
+18:17:35 031:005 > </section>
+18:17:37 031:006 > =
+18:17:48 029:006 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:18:05 029:005 > <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button>
+18:18:05 029:266 > </section>
+18:18:05 007:005 > section
+18:18:05 029:009 > <section>
+18:18:22 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:18:29 078:010 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:18:35 081:008 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:19:59 077:010 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:27:13 081:023 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:27:15 080:008 > <section>    <button class="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe#:~:text=Tic-tac-toe%20%28American%20English%29%2C%20noughts%20and%20crosses%20%28Commonwealth%20English%29%2C,one%20with%20Xs%20and%20the%20other%20with%20Os."> Reglas del juego </button></section>
+18:28:27 080:288 > >
+        <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" target="_blank" rel="noopener noreferrer">
+          Reglas del juego
+        </a
+18:28:27 073:010 > <GameInfo
+18:29:37 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.css
+----------------------------------------
+18:29:47 374:002 > justify-content: center;
+18:31:50 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+18:31:54 076:012 > <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
+          Reglas del juego
+        </a>
+18:32:25 078:008 > <a className="rules" href="https://en.wikipedia.org/wiki/Tic-tac-toe" >
+          Reglas del juego
+        </a>
