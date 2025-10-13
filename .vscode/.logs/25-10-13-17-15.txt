@@ -1,0 +1,68 @@
+25-10-13 17:15 Session started
+----------------------------------------
+17:27:03 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+17:27:08 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+17:36:30 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+17:36:51 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+17:36:57 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+17:37:01 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+17:39:52 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+17:40:09 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+17:40:10 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\setupTests.js
+----------------------------------------
+17:40:12 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+17:40:14 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+17:40:33 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\public\index.html
+----------------------------------------
+17:41:17 Document switched to: c:\xampp\htdocs\Trabajos\tic-tac-toe\src\index.js
+----------------------------------------
+17:41:34 065:007 > <section className="game">
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+17:41:59 072:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+
+17:42:12 067:017 > /
+17:42:12 067:018 > //
+17:42:13 067:019 > //l
+17:42:13 067:020 > //lo
+17:42:13 067:022 > //lo q
+17:42:13 067:023 > //lo qu
+17:42:13 067:024 > //lo que
+17:42:13 067:026 > //lo que m
+17:42:14 067:027 > //lo que me
+17:42:14 067:029 > //lo que me c
+17:42:15 067:030 > //lo que me ci
+17:42:15 067:030 > //lo que me cio
+17:42:15 067:031 > //lo que me cios
+17:42:16 067:032 > //lo que me ciost
+17:42:16 067:033 > //lo que me ciostó
+17:42:16 067:035 > //lo que me ciostó e
+17:42:16 067:036 > //lo que me ciostó en
+17:42:17 067:037 > //lo que me ciostó enc
+17:42:17 067:038 > //lo que me ciostó enco
+17:42:17 067:039 > //lo que me ciostó encon
+17:42:17 067:040 > //lo que me ciostó encont
+17:42:17 067:041 > //lo que me ciostó encontr
+17:42:17 067:042 > //lo que me ciostó encontra
+17:42:18 067:043 > //lo que me ciostó encontrar
+17:42:18 067:045 > //lo que me ciostó encontrar e
+17:42:18 067:046 > //lo que me ciostó encontrar es
+17:42:18 067:047 > //lo que me ciostó encontrar est
+17:42:18 067:048 > //lo que me ciostó encontrar esto
