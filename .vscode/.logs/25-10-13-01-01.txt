@@ -1,0 +1,17 @@
+25-10-13 01:01 Session started
+----------------------------------------
+01:02:30 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-13-01-01.txt
+----------------------------------------
+01:24:36 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+01:24:58 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\public\index.html
+----------------------------------------
+01:26:39 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+01:30:00 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+01:32:15 075:012 > />
+01:32:16 074:012 > xIsNext={this.state.xIsNext}
+01:32:16 073:014 > winner={winner}
+01:32:16 072:014 > status={status}
+01:32:17 071:014 > <GameInfo
