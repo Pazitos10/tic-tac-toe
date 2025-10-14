@@ -166,6 +166,7 @@ h1 {
   max-width: 35rem;
   width: 100%;
   height: auto;
+  margin-bottom: 2rem;
 }
 
 .friends img {
@@ -189,6 +190,7 @@ h1 {
 
 .game-information {
  position: relative;
+ text-align: center;
 }
 
 .player-x {

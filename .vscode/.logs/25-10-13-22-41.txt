@@ -1,0 +1,164 @@
+25-10-13 22:41 Session started
+----------------------------------------
+22:41:10 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+23:07:48 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+23:12:05 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:15:24 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:15:40 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:15:46 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:15:55 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+23:16:01 019:006 > <
+23:16:02 019:007 > <b
+23:16:03 019:008 > <bu
+23:16:03 019:009 > <but
+23:16:03 019:010 > <butt
+23:16:04 019:011 > <butto
+23:16:04 019:012 > <button
+23:16:05 019:007 > button
+23:16:06 019:013 > >
+23:16:07 019:014 > </button>
+
+23:16:26 020:008 > R
+23:16:26 020:009 > Re
+23:16:27 020:010 > Reg
+23:16:27 020:011 > Regl
+23:16:27 020:012 > Regla
+23:16:27 020:013 > Reglas
+23:16:29 020:015 > Reglas d
+23:16:29 020:016 > Reglas de
+23:16:29 020:017 > Reglas del
+23:16:30 020:019 > Reglas del j
+23:16:30 020:020 > Reglas del ju
+23:16:30 020:021 > Reglas del jue
+23:16:30 020:022 > Reglas del jueg
+23:16:30 020:023 > Reglas del juego
+
+23:16:34 019:014 > o
+23:16:34 019:015 > on
+23:16:36 019:014 > on h
+23:16:39 019:015 > on hr
+23:16:39 019:016 > on hre
+23:16:43 019:014 > on hreo
+23:16:44 019:015 > on hreon
+23:16:44 019:016 > on hreonc
+23:16:45 019:017 > on hreoncl
+23:16:46 019:018 > on hreoncli
+23:16:46 019:019 > on hreonclic
+23:16:47 019:020 > on hreonclick
+23:16:49 019:014 > onClick={}
+23:17:21 019:006 > <
+23:17:21 019:007 > <a
+23:17:22 019:010 > <a hr
+23:17:22 019:009 > <a h
+23:17:22 019:011 > <a hre
+23:17:22 019:012 > <a href
+23:17:23 019:013 > <a href=
+23:17:26 019:009 > href=''
+23:17:28 019:016 > >
+23:17:28 019:017 > </a>
+
+23:17:33 023:006 > <
+23:17:34 023:007 > </
+23:17:35 023:008 > </a
+23:17:36 023:009 > </a>
+23:18:19 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+23:18:30 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:18:39 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+23:19:00 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:19:17 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:19:32 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+23:19:37 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:20:16 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:20:25 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:20:34 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:21:56 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+23:22:00 020:016 > c
+23:22:00 020:017 > cl
+23:22:00 020:018 > cla
+23:22:00 020:019 > clas
+23:22:01 020:020 > class
+23:22:03 020:016 > className=''
+23:22:04 020:027 > r
+23:22:04 020:028 > re
+23:22:04 020:029 > res
+23:22:04 020:030 > rest
+23:22:05 020:031 > resta
+23:22:05 020:032 > restar
+23:22:06 020:033 > restart
+23:22:08 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:22:13 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:22:17 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:22:19 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:24:13 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+
+23:26:32 191:001 > a
+23:26:32 191:002 > al
+23:26:32 191:003 > ali
+23:26:33 191:004 > alig
+23:26:33 191:005 > align
+23:26:34 191:006 > align-
+23:26:35 191:001 > align-items: ;
+23:26:36 191:014 > c
+23:26:37 191:015 > ce
+23:26:37 191:014 > center
+23:29:05 191:001 > t
+23:29:05 191:002 > te
+23:29:06 191:003 > tex
+23:29:07 191:004 > text
+23:29:08 191:001 > text-align
+23:30:19 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:30:23 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+23:30:25 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:30:32 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+
+23:31:55 192:001 > g
+23:31:55 192:002 > ga
+23:31:57 192:003 > gap
+23:31:58 192:004 > gap:
+23:31:59 192:006 > gap: 1
+23:31:59 192:007 > gap: 1r
+23:31:59 192:008 > gap: 1re
+23:31:59 192:009 > gap: 1rem
+23:32:00 192:010 > gap: 1rem;
+
+23:38:11 168:002 > m
+23:38:11 168:003 > ma
+23:38:12 168:004 > mar
+23:38:12 168:005 > marg
+23:38:12 168:006 > margi
+23:38:12 168:007 > margin
+23:38:14 168:008 > margin-
+23:38:15 168:002 > margin-bottom: ;
+23:38:17 168:017 > 1
+23:38:17 168:018 > 1r
+23:38:18 168:019 > 1re
+23:38:18 168:020 > 1rem
+23:40:10 168:017 > 1rem2
