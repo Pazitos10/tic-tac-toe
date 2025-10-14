@@ -59,3 +59,11 @@
 ----------------------------------------
 02:08:41 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
 ----------------------------------------
+02:12:55 328:000 > background: yellow;
+02:13:25 328:000 > background: yellow;
+02:14:00 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.js
+----------------------------------------
+02:14:13 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------
+02:17:15 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\index.css
+----------------------------------------

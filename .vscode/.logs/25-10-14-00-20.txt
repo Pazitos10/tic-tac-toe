@@ -1,0 +1,32 @@
+25-10-14 00:20 Session started
+----------------------------------------
+00:20:52 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+00:21:22 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-14-00-20.txt
+----------------------------------------
+00:21:25 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+00:21:38 001:055 > a
+00:21:38 001:056 > ar
+00:21:38 001:057 > ara
+00:21:38 001:058 > aran
+00:21:39 001:059 > aranj
+00:21:39 001:060 > aranja
+00:22:14 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+00:22:36 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-13-22-41.txt
+----------------------------------------
+00:23:02 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+00:23:08 001:000 > import Player2 from '../../assets/images/astronauta-2.webp'
+00:23:09 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-14-00-20.txt
+----------------------------------------
+00:23:41 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+00:23:46 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-14-00-20.txt
+----------------------------------------
+00:24:08 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\.vscode\.logs\25-10-13-22-41.txt
+----------------------------------------
+00:24:39 Document switched to: c:\Users\Alambrito\Desktop\taller_experimento\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
