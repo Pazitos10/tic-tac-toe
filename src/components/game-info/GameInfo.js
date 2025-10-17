@@ -1,5 +1,7 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
+//import Player2 from '../../assets/images/astronauta-2.webp'
+// New orange version of astronaut
+import Player2 from '../../assets/images/astronauta-2-naranja.webp'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
