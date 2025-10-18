@@ -1,0 +1,19 @@
+25-10-18 10:25 Session started
+----------------------------------------
+10:27:39 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\.vscode\.logs\25-10-18-10-25.txt
+----------------------------------------
+10:27:40 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\.vscode\.logs\25-09-21-20-22.txt
+----------------------------------------
+10:27:46 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\.vscode\.logs\25-10-18-10-25.txt
+----------------------------------------
+10:30:42 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+10:31:10 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+10:31:15 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.js
+----------------------------------------
+10:31:34 066:000 > <Board
+10:31:34 067:000 > squares={current.squares}
+10:31:34 068:000 > onClick={(i) => this.handleClick(i)}
+10:31:35 069:000 > jumpTo={(i) => this.jumpTo(i)}
+10:31:35 070:000 > />
