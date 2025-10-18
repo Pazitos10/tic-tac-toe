@@ -203,3 +203,25 @@
 10:39:42 019:100 > _bla
 10:39:42 019:101 > _blan
 10:39:42 019:102 > _blank
+10:40:38 019:000 > <a class="rules-container" href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target='_blank'><button class="rules">Reglas del juego</button></a>
+10:41:45 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.css
+----------------------------------------
+10:41:49 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.js
+----------------------------------------
+10:41:52 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:42:05 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+10:42:07 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:43:03 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:43:07 001:053 > -
+10:43:07 001:054 > -N
+10:43:07 001:055 > -NA
+10:43:08 001:056 > -NAR
+10:43:08 001:057 > -NARA
+10:43:08 001:058 > -NARAN
+10:43:08 001:059 > -NARANJ
+10:43:08 001:041 > astronauta-2-naranja.webp
