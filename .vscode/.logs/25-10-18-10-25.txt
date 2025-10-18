@@ -30,3 +30,176 @@
 ----------------------------------------
 10:33:51 328:014 > rgb(255, 251, 0)
 10:33:53 328:014 > rgb(243, 240, 60)
+10:34:18 328:000 > background: rgb(243, 240, 60);
+10:35:06 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.js
+----------------------------------------
+10:35:16 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+10:35:21 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.js
+----------------------------------------
+10:35:23 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:35:29 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+10:35:32 019:041 > "
+10:35:34 019:014 > ""
+10:36:14 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.css
+----------------------------------------
+10:36:28 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:36:30 019:006 > ""<
+10:36:30 019:007 > ""<d
+10:36:31 019:008 > ""<di
+10:36:31 019:009 > ""<div
+10:36:31 019:011 > ""<div c
+10:36:31 019:012 > ""<div cl
+10:36:31 019:013 > ""<div cla
+10:36:31 019:014 > ""<div clas
+10:36:32 019:015 > ""<div class
+10:36:32 019:016 > ""<div class=
+10:36:32 019:017 > ""
+10:36:33 019:018 > r
+10:36:33 019:019 > ru
+10:36:33 019:020 > rul
+10:36:33 019:021 > rule
+10:36:33 019:022 > rulea
+10:36:33 019:023 > ruleas
+10:36:33 019:024 > ruleas-
+10:36:33 019:025 > ruleas-c
+10:36:34 019:022 > ruleas-cs
+10:36:34 019:023 > ruleas-cs-
+10:36:34 019:024 > ruleas-cs-c
+10:36:35 019:025 > ruleas-cs-co
+10:36:35 019:026 > ruleas-cs-cot
+10:36:35 019:027 > ruleas-cs-cota
+10:36:35 019:026 > ruleas-cs-cotan
+10:36:35 019:027 > ruleas-cs-cotant
+10:36:36 019:028 > ruleas-cs-cotanta
+10:36:36 019:029 > ruleas-cs-cotantai
+10:36:36 019:030 > ruleas-cs-cotantain
+10:36:36 019:031 > ruleas-cs-cotantaine
+10:36:36 019:032 > ruleas-cs-cotantainer
+10:36:37 019:034 > ruleas-cs-cotantainer>
+10:36:37 019:035 > </div>
+10:36:39 022:079 > </div>
+
+10:36:43 020:011 > c
+10:36:44 020:012 > cl
+10:36:44 020:013 > cla
+10:36:44 020:014 > clas
+10:36:44 020:015 > class
+10:36:44 020:016 > class=
+10:36:45 020:017 > ""
+10:36:45 020:018 > r
+10:36:45 020:019 > ru
+10:36:46 020:020 > rul
+10:36:46 020:021 > rule
+10:36:46 020:022 > rules
+10:36:55 020:067 > rulesR
+10:36:56 020:068 > rulesRe
+10:36:56 020:069 > rulesReg
+10:36:56 020:070 > rulesRegl
+10:36:56 020:071 > rulesRegla
+10:36:56 020:072 > rulesReglas
+10:36:56 020:074 > rulesReglas d
+10:36:56 020:075 > rulesReglas de
+10:36:56 020:076 > rulesReglas del
+10:36:57 020:078 > rulesReglas del j
+10:36:57 020:079 > rulesReglas del ju
+10:36:57 020:080 > rulesReglas del jue
+10:36:57 020:081 > rulesReglas del jueg
+10:36:57 020:082 > rulesReglas del juego
+10:37:13 020:023 > rulesReglas del juego-
+10:37:13 020:024 > rulesReglas del juego-c
+10:37:13 020:025 > rulesReglas del juego-co
+10:37:13 020:026 > rulesReglas del juego-con
+10:37:13 020:027 > rulesReglas del juego-cont
+10:37:13 020:028 > rulesReglas del juego-conta
+10:37:13 020:029 > rulesReglas del juego-contai
+10:37:13 020:030 > rulesReglas del juego-contain
+10:37:13 020:031 > rulesReglas del juego-containe
+10:37:13 020:032 > rulesReglas del juego-container
+10:37:24 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.css
+----------------------------------------
+10:37:40 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:37:50 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\index.css
+----------------------------------------
+
+10:38:05 347:002 > d
+10:38:05 347:003 > de
+10:38:05 347:004 > dec
+10:38:05 347:005 > deco
+10:38:06 347:006 > decor
+10:38:06 347:007 > decora
+10:38:06 347:008 > decorat
+10:38:06 347:009 > decorati
+10:38:06 347:010 > decoratio
+10:38:07 347:011 > decoration
+10:38:07 347:012 > decoration-
+10:38:07 347:013 > decoration-n
+10:38:07 347:014 > decoration-no
+10:38:07 347:015 > decoration-non
+10:38:08 347:016 > decoration-none
+10:38:09 347:012 > decoration-none:
+10:38:09 347:014 > decoration-none: n
+10:38:09 347:015 > decoration-none: no
+10:38:10 347:016 > decoration-none: non
+10:38:10 347:017 > decoration-none: none
+10:38:10 347:018 > decoration-none: none;
+10:38:16 347:002 > decoration-none: none;t
+10:38:16 347:003 > decoration-none: none;te
+10:38:16 347:004 > decoration-none: none;tex
+10:38:16 347:005 > decoration-none: none;text
+10:38:17 347:006 > decoration-none: none;text-
+10:38:17 347:007 > decoration-none: none;text-d
+10:38:17 347:008 > decoration-none: none;text-de
+10:38:17 347:009 > decoration-none: none;text-dec
+10:38:17 347:010 > decoration-none: none;text-deco
+10:38:17 347:002 > text-decoration: ;
+10:38:18 347:019 > :
+10:38:18 347:019 > :n
+10:38:18 347:020 > :no
+10:38:19 347:021 > :non
+10:38:19 347:019 > none
+10:38:23 Document switched to: d:\Users\Cundidor\Desktop\Proyectos\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+10:38:33 019:081 > </button>
+
+10:38:40 019:065 > c
+10:38:41 019:066 > cl
+10:38:41 019:067 > cla
+10:38:41 019:068 > clas
+10:38:42 019:065 > class
+10:38:43 019:070 > =
+10:38:43 019:071 > ""
+10:38:43 019:072 > r
+10:38:44 019:073 > ru
+10:38:44 019:074 > rul
+10:38:44 019:075 > rule
+10:38:44 019:076 > rules
+10:38:48 019:021 > rules-
+10:38:48 019:022 > rules-c
+10:38:48 019:023 > rules-co
+10:38:48 019:024 > rules-con
+10:38:48 019:025 > rules-cont
+10:38:49 019:026 > rules-conta
+10:38:49 019:027 > rules-contai
+10:38:49 019:028 > rules-contain
+10:38:49 019:029 > rules-containe
+10:38:49 019:030 > rules-container
+10:39:22 019:039 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+10:39:32 019:089 >  s
+10:39:34 019:089 >  sd
+10:39:38 019:089 >  sdh
+10:39:40 019:089 >  sdht
+10:39:40 019:090 >  sdhta
+10:39:40 019:091 >  sdhtar
+10:39:40 019:092 >  sdhtarg
+10:39:40 019:089 > target=''
+10:39:42 019:097 > _
+10:39:42 019:098 > _b
+10:39:42 019:099 > _bl
+10:39:42 019:100 > _bla
+10:39:42 019:101 > _blan
+10:39:42 019:102 > _blank
