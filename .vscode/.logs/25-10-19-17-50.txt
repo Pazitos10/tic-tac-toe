@@ -1,0 +1,43 @@
+25-10-19 17:50 Session started
+----------------------------------------
+17:54:27 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:54:39 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:54:42 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/reportWebVitals.js
+----------------------------------------
+17:54:45 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+17:54:56 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:54:57 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:55:04 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/reportWebVitals.js
+----------------------------------------
+17:55:07 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/setupTests.js
+----------------------------------------
+17:55:11 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/public/index.html
+----------------------------------------
+17:55:24 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:55:25 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:56:29 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+17:56:35 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:56:50 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:56:59 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/helpers/calculateWinner.js
+----------------------------------------
+17:57:05 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+17:57:12 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+17:57:12 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+17:57:46 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
