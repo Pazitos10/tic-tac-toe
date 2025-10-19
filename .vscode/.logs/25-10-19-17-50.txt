@@ -69,3 +69,328 @@
 18:09:10 328:017 > yell
 18:09:10 328:018 > yello
 18:09:10 328:019 > yellow
+18:19:30 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+18:20:09 019:006 > git reset --hard 182cdfda49684282c127b0ae86cdb1cc28f9cd82
+
+18:20:12 019:006 > <
+18:20:13 019:007 > <b
+18:20:14 019:008 > <bu
+18:20:14 019:009 > <but
+18:20:14 019:010 > <butt
+18:20:14 019:007 > button
+18:20:15 019:013 > >
+18:20:15 019:014 > </button>
+18:20:16 019:014 > <
+18:20:29 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+18:20:42 019:015 > "
+18:20:44 019:014 > ""
+18:20:44 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+18:21:01 019:073 > R
+18:21:02 019:074 > Re
+18:21:02 019:075 > Reg
+18:21:02 019:076 > Regl
+18:21:02 019:077 > Regla
+18:21:02 019:078 > Reglas
+18:21:03 019:080 > Reglas d
+18:21:03 019:081 > Reglas de
+18:21:03 019:082 > Reglas del
+18:21:04 019:084 > Reglas del j
+18:21:04 019:085 > Reglas del ju
+18:21:04 019:086 > Reglas del jue
+18:21:04 019:087 > Reglas del jueg
+18:21:04 019:088 > Reglas del juego
+18:21:05 019:089 > Reglas del juego.
+18:23:38 019:073 > Reglas del juego. v
+18:23:38 019:074 > Reglas del juego. va
+18:23:38 019:075 > Reglas del juego. var
+18:23:38 019:076 > Reglas del juego. vari
+18:23:38 019:077 > Reglas del juego. varia
+18:23:38 019:078 > Reglas del juego. varian
+18:23:39 019:079 > Reglas del juego. variant
+18:23:39 019:080 > Reglas del juego. variant=
+18:23:39 019:081 > ""
+18:23:41 019:082 > c
+18:23:41 019:083 > co
+18:23:42 019:084 > con
+18:23:42 019:085 > cont
+18:23:42 019:086 > conta
+18:23:42 019:087 > contai
+18:23:42 019:088 > contain
+18:23:42 019:089 > containe
+18:23:43 019:090 > contained
+
+18:24:25 002:000 > i
+18:24:34 002:000 > import * as React from 'react';
+import Stack from '@mui/material/Stack';
+import Button from '@mui/material/Button';
+18:25:25 021:004 > <Button variant="contained">Contained</Button>
+
+18:25:36 021:005 > b
+18:25:38 021:043 > bb
+18:25:42 021:043 > bbB
+18:25:43 021:005 > bbBB
+
+18:27:49 020:073 > c
+18:27:49 020:074 > cl
+18:27:50 020:075 > cla
+18:27:50 020:076 > clas
+18:27:50 020:077 > class
+18:27:57 020:080 > classr
+18:27:58 020:081 > classru
+18:27:58 020:082 > classrul
+18:27:58 020:083 > classrule
+18:27:58 020:084 > classrules
+18:28:04 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+
+18:28:39 128:000 > .
+18:28:41 128:001 > .r
+18:28:41 128:002 > .ru
+18:28:42 128:003 > .rul
+18:28:42 128:004 > .rule
+18:28:42 128:005 > .rules
+18:28:42 128:000 > .rules
+18:29:10 128:007 >  ´
+18:29:11 128:007 >  ´`
+18:29:12 128:007 > {}
+
+18:29:30 129:002 > a
+18:29:31 129:003 > al
+18:29:31 129:004 > all
+18:29:31 129:002 > align-items: ;
+18:29:32 129:015 > c
+18:29:32 129:016 > ce
+18:29:32 129:015 > center
+18:29:34 129:015 > ce
+18:29:35 129:002 > al
+18:29:35 129:004 > l
+
+18:29:50 128:006 > b
+18:29:51 128:007 > bt
+18:29:51 128:008 > btn
+18:29:53 128:006 > btnB
+18:29:54 128:007 > btnBt
+18:29:54 128:008 > btnBtn
+18:29:56 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:29:57 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:29:59 020:085 > B
+18:30:00 020:086 > Bt
+18:30:00 020:087 > Btn
+18:30:03 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+
+18:30:26 115:016 > ,
+18:30:27 115:018 > , .
+18:30:28 115:019 > , .r
+18:30:28 115:020 > , .ru
+18:30:28 115:021 > , .rul
+18:30:28 115:022 > , .rule
+18:30:29 115:018 > .rulesBtn
+18:30:37 119:029 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+18:30:46 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:30:47 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:30:49 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:31:04 129:000 > --dark-blue
+
+18:31:14 129:002 > b
+18:31:14 129:003 > bo
+18:31:15 129:004 > bor
+18:31:15 129:005 > bord
+18:31:15 129:006 > borde
+18:31:15 129:007 > border
+18:31:16 129:008 > border:
+18:31:16 129:010 > border: 1
+18:31:16 129:011 > border: 1p
+18:31:16 129:012 > border: 1px
+18:31:17 129:014 > border: 1px s
+18:31:17 129:015 > border: 1px so
+18:31:17 129:016 > border: 1px sol
+18:31:17 129:017 > border: 1px soli
+18:31:18 129:018 > border: 1px solid
+18:31:18 129:020 > border: 1px solid v
+18:31:18 129:021 > border: 1px solid va
+18:31:18 129:022 > border: 1px solid var
+18:31:18 129:023 > ()
+18:31:19 129:024 > --dark-blue
+18:31:21 129:036 > ;
+18:31:26 130:002 > border: 1px solid var(--dark-blue);
+
+18:31:32 130:002 > b
+18:31:32 130:003 > ba
+18:31:32 130:004 > bac
+18:31:33 130:005 > back
+18:31:33 130:002 > background-color
+
+18:31:50 129:002 > a
+18:31:50 129:003 > al
+18:31:50 129:004 > ali
+18:31:50 129:002 > align-items: ;
+18:31:51 129:015 > c
+18:31:51 129:016 > ce
+18:31:51 129:015 > center
+18:33:03 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:33:04 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:33:07 020:088 > .
+18:33:08 020:090 > .rules-container
+18:33:17 020:090 > .
+18:33:39 020:089 > .rules-container
+18:33:54 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:33:55 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:34:02 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:34:19 020:009 > c
+18:34:19 020:010 > cl
+18:34:19 020:011 > cla
+18:34:20 020:012 > clas
+18:34:20 020:013 > class
+18:34:20 020:015 > class =
+18:34:21 020:014 > class = =
+18:34:21 020:015 > class = ="
+18:34:22 020:016 > class = =""
+18:34:23 020:016 > .rules-container
+18:34:43 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+
+18:35:00 130:026 > l
+18:35:00 130:027 > li
+18:35:01 130:028 > lig
+18:35:01 130:024 > --light-blue
+
+18:35:05 131:026 > l
+18:35:05 131:027 > li
+18:35:05 131:028 > lig
+18:35:05 131:024 > --light-blue
+18:35:08 131:024 > --lig
+18:35:09 131:026 > dark-blue
+18:35:09 130:024 > --lig
+18:35:09 130:026 > dark-blue
+18:35:10 129:015 > ce
+18:35:12 129:015 > center
+18:35:48 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:35:49 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:36:06 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:36:07 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:36:08 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:36:11 020:109 > ,
+18:36:12 020:109 > , ,
+18:36:13 020:109 > Btn
+18:36:14 020:112 > ,
+18:36:14 020:114 > , r
+18:36:14 020:115 > , ru
+18:36:15 020:116 > , rul
+18:36:15 020:117 > , rule
+18:36:15 020:118 > , rules
+18:36:23 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:37:17 352:002 > border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+18:37:26 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:37:27 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:37:30 020:104 > r
+18:37:30 020:105 > ru
+18:37:30 020:106 > rul
+18:37:30 020:107 > rule
+18:37:30 020:108 > rules
+18:37:34 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:37:34 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:38:09 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:38:18 020:031 > rules,
+18:38:19 020:033 > rules, r
+18:38:19 020:034 > rules, ru
+18:38:19 020:035 > rules, rul
+18:38:19 020:036 > rules, rule
+18:38:19 020:037 > rules, rules
+18:38:29 020:031 > rules, rules  ,
+18:39:02 020:089 > rules, rules  ,>
+18:39:03 020:089 > rules, rules  ,><
+18:39:04 020:090 > rules, rules  ,><(
+18:39:04 020:090 > rules, rules  ,><(/
+18:39:05 020:091 > rules, rules  ,><(/a
+18:39:05 020:091 > a>
+18:39:13 020:089 > <button class="rules">Reglas del juego
+18:39:22 020:006 > button class="rules">
+18:39:22 020:027 > </section>
+18:39:24 020:006 > Z
+18:39:25 020:006 > Z<
+18:39:41 020:026 > Z<-
+18:39:42 020:027 > Z<-c
+18:39:42 020:028 > Z<-co
+18:39:43 020:027 > Z<-coo
+18:39:43 020:028 > Z<-coon
+18:39:43 020:029 > Z<-coont
+18:39:44 020:027 > Z<-coontc
+18:39:44 020:028 > Z<-coontco
+18:39:44 020:029 > Z<-coontcon
+18:39:44 020:030 > Z<-coontcont
+18:39:44 020:031 > Z<-coontconta
+18:39:45 020:032 > Z<-coontcontai
+18:39:45 020:033 > Z<-coontcontain
+18:39:45 020:034 > Z<-coontcontaine
+18:39:45 020:035 > Z<-coontcontainer
+18:39:49 020:048 > Z<-coontcontainerr
+18:39:49 020:049 > Z<-coontcontainerru
+18:39:49 020:050 > Z<-coontcontainerrul
+18:39:50 020:051 > Z<-coontcontainerrule
+18:39:50 020:052 > Z<-coontcontainerrules
+18:40:22 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:40:36 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:40:38 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+18:40:39 020:048 > rules-container
+18:40:39 020:027 > ont
+18:40:39 020:027 > co
+18:40:39 020:028 > </section>
+18:40:39 020:006 > Z
+18:40:40 020:089 > Z<
+18:40:40 020:090 > button class="rules">
+18:40:41 020:091 > a
+18:40:41 020:090 > a(
+18:40:42 020:089 > a(>
+18:40:42 020:098 > </a>
+18:40:44 020:089 > <button class="rules">Reglas del juego
+18:40:59 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.js
+----------------------------------------
+18:41:00 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:41:21 347:002 > text-decoration: none;

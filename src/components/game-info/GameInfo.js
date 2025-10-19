@@ -1,6 +1,7 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
 import Player2 from '../../assets/images/astronauta-2.webp'
 
+
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
     <section className="game-information">
@@ -17,6 +18,7 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <a class="rules-container" href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button class="rules">Reglas del juego</button></a>
     </section>
   )
 }

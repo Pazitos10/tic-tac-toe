@@ -113,7 +113,7 @@ h1 {
   gap: 1rem;
   align-items: center;
 }
-.restart, .rules {
+.restart, .rules{
   background-color: transparent;
   padding: 0.5rem 4rem;
   cursor: pointer;
@@ -345,10 +345,12 @@ h1 {
   display: flex;
   justify-content: center;
   margin-top: 30px;
+  text-decoration: none;
   /* position: relative;
   top: -10px; */
 }
 
 .rules {
-  text-decoration: none;
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
 }
