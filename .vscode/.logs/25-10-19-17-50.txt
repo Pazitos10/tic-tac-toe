@@ -650,3 +650,12 @@ import Button from '@mui/material/Button';
 18:49:38 001:051 > luchador.pn
 18:49:38 001:052 > luchador.png
 18:49:39 001:041 > luchador.png
+18:50:29 001:000 > import Player2 from '../../assets/images/luchador.png'
+18:51:25 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/.gitignore
+----------------------------------------
+18:51:49 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/.vscode/.logs/25-10-19-17-50.txt
+----------------------------------------
+18:51:50 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/.vscode/.logs/25-09-21-20-22.txt
+----------------------------------------
+18:52:09 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
