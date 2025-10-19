@@ -41,3 +41,31 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+18:04:56 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+18:06:05 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:06:58 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+18:07:13 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+18:07:20 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/helpers/calculateWinner.js
+----------------------------------------
+18:07:25 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/components/square/Square.js
+----------------------------------------
+18:07:33 Document switched to: /home/trusty/Work-Space/Universidad/Experimento/tic-tac-toe/src/index.css
+----------------------------------------
+
+18:09:10 328:014 > y
+18:09:10 328:015 > ye
+18:09:10 328:016 > yel
+18:09:10 328:017 > yell
+18:09:10 328:018 > yello
+18:09:10 328:019 > yellow
