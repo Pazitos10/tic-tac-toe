@@ -387,3 +387,8 @@ npm --version
 ----------------------------------------
 03:18:23 347:000 > position: relative;
   top: -10px;
+03:20:27 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+03:20:30 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+03:21:26 001:041 > astronauta-2-naranja
