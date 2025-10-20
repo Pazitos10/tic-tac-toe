@@ -227,3 +227,163 @@ npm --version
 03:00:21 328:014 > rgb(255, 245, 112)
 03:01:10 328:014 > rgb(255, 244, 92)
 03:02:10 328:000 > background: rgb(255, 244, 92);
+03:03:56 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+03:04:12 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+03:04:13 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\setupTests.js
+----------------------------------------
+03:04:32 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+03:04:55 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+03:05:03 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+03:05:17 019:014 > "
+03:05:21 019:041 > ""
+03:05:37 019:051 > ""R
+03:05:37 019:052 > ""Re
+03:05:38 019:053 > ""Reg
+03:05:38 019:054 > ""Regl
+03:05:38 019:055 > ""Regla
+03:05:38 019:056 > ""Reglas
+03:05:39 019:058 > ""Reglas d
+03:05:39 019:059 > ""Reglas de
+03:05:39 019:060 > ""Reglas del
+03:05:40 019:062 > ""Reglas del J
+03:05:41 019:063 > ""Reglas del Ju
+03:05:41 019:064 > ""Reglas del Jue
+03:05:41 019:065 > ""Reglas del Jueg
+03:05:41 019:066 > ""Reglas del Juego
+03:07:44 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+03:08:23 019:006 > <
+03:08:27 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+03:08:48 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+03:08:54 020:109 > */}
+03:08:55 020:006 > {/*
+03:09:07 020:109 > */}
+03:09:07 020:006 > {/*
+
+03:09:12 020:006 > {
+03:09:16 019:006 > <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+03:09:20 019:025 > i
+03:09:20 019:026 > in
+03:09:22 019:025 > inw
+03:09:23 019:026 > inwi
+03:09:23 019:027 > inwik
+03:09:23 019:028 > inwiki
+03:09:23 019:029 > inwikip
+03:09:23 019:030 > inwikipe
+03:09:24 019:031 > inwikiped
+03:09:24 019:032 > inwikipedi
+03:09:24 019:033 > inwikipedia
+03:09:38 019:061 > inwikipedia"
+03:09:38 019:044 > inwikipedia""
+03:09:39 019:045 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+
+03:09:48 020:008 > R
+03:09:49 020:009 > Re
+03:09:49 020:010 > Reg
+03:09:49 020:011 > Regl
+03:09:49 020:012 > Regla
+03:09:49 020:013 > Reglas
+03:09:50 020:015 > Reglas d
+03:09:50 020:016 > Reglas de
+03:09:50 020:017 > Reglas del
+03:09:51 020:019 > Reglas del j
+03:09:51 020:020 > Reglas del ju
+03:09:52 020:019 > Reglas del juJ
+03:09:52 020:020 > Reglas del juJu
+03:09:52 020:021 > Reglas del juJue
+03:09:53 020:022 > Reglas del juJueg
+03:09:53 020:023 > Reglas del juJuego
+03:10:00 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+03:11:24 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+03:11:29 019:025 > r
+03:11:29 019:026 > ru
+03:11:29 019:027 > rul
+03:11:29 019:028 > rule
+03:11:30 019:029 > rules
+03:12:09 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas">
+03:12:09 019:072 > </a>
+03:12:16 021:015 > </a>
+03:12:25 019:097 > >
+03:13:47 019:009 > > r
+03:13:48 019:009 > > rt
+03:13:48 019:010 > > rta
+03:13:49 019:012 > > rtarg
+03:13:49 019:011 > > rtar
+03:13:49 019:013 > > rtarge
+03:13:49 019:014 > > rtarget
+03:13:50 019:015 > > rtarget=
+03:13:59 019:016 > ""
+03:14:00 019:017 > _
+03:14:00 019:018 > _b
+03:14:00 019:019 > _bl
+03:14:00 019:020 > _bla
+03:14:01 019:021 > _blan
+03:14:01 019:022 > _blank
+03:14:01 019:023 > _blank"
+03:14:14 019:006 > _blank"<
+03:14:14 019:007 > _blank"<b
+03:14:14 019:008 > _blank"<bl
+03:14:15 019:009 > _blank"<bla
+03:14:15 019:010 > _blank"<blan
+03:14:16 019:011 > _blank"<blank
+03:14:18 019:008 > _blank"<blankr
+03:14:18 019:009 > _blank"<blankr>
+03:14:18 019:010 > </br>
+03:15:36 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+03:16:01 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+03:16:07 019:006 > <
+03:16:07 019:007 > <d
+03:16:08 019:008 > <di
+03:16:08 019:009 > <div
+03:16:10 019:011 > <div c
+03:16:10 019:012 > <div cl
+03:16:10 019:013 > <div cla
+03:16:11 019:014 > <div clas
+03:16:11 019:015 > <div class
+03:16:12 019:016 > <div classN
+03:16:12 019:017 > <div classNA
+03:16:12 019:018 > <div classNAm
+03:16:12 019:019 > <div classNAme
+03:16:13 019:017 > <div classNAmea
+03:16:14 019:018 > <div classNAmeam
+03:16:14 019:019 > <div classNAmeame
+03:16:15 019:020 > <div classNAmeame=
+03:16:17 019:021 > ''
+03:16:18 019:022 > r
+03:16:18 019:023 > ru
+03:16:18 019:024 > rul
+03:16:18 019:025 > rule
+03:16:18 019:026 > rules
+03:16:19 019:027 > rules-
+03:16:19 019:028 > rules-c
+03:16:19 019:029 > rules-co
+03:16:19 019:030 > rules-con
+03:16:20 019:031 > rules-cont
+03:16:20 019:032 > rules-conta
+03:16:20 019:033 > rules-contai
+03:16:20 019:034 > rules-contain
+03:16:20 019:035 > rules-containe
+03:16:20 019:036 > rules-container
+03:16:23 019:038 > rules-container>
+03:16:23 019:039 > </div>
+03:16:29 020:008 > <a target="_blank" href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas"><button className="rules">
+        Reglas del Juego
+      </button></a>
+03:16:42 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+03:18:23 347:000 > position: relative;
+  top: -10px;
