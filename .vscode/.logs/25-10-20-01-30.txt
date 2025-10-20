@@ -1,0 +1,216 @@
+25-10-20 01:30 Session started
+----------------------------------------
+01:30:06 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+01:31:58 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\package.json
+----------------------------------------
+01:32:07 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+01:44:14 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\robots.txt
+----------------------------------------
+01:44:26 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+01:44:36 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+01:48:36 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+01:49:02 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\index.html
+----------------------------------------
+01:49:15 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+01:50:11 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+01:50:53 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+01:51:03 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\index.html
+----------------------------------------
+01:51:12 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\manifest.json
+----------------------------------------
+01:51:23 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+01:51:37 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+01:54:41 021:000 > "workbench.editor.empty.hint": "hidden",
+    "workbench.externalBrowser": "chrome"
+01:54:49 022:000 > "workbench.externalBrowser": "chrome",
+    "livePreview.customExternalBrowser": "Chrome"
+01:54:56 022:000 > "workbench.externalBrowser": "chrome"
+01:55:32 Document switched to: tasks
+----------------------------------------
+01:55:37 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+01:55:38 Document switched to: tasks
+----------------------------------------
+01:55:45 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+01:55:46 Document switched to: tasks
+----------------------------------------
+01:55:49 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+02:01:09 022:000 > "workbench.externalBrowser": "chrome",
+    "liveServer.settings.CustomBrowser": "chrome"
+02:10:40 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:12:52 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\index.html
+----------------------------------------
+02:13:06 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\manifest.json
+----------------------------------------
+02:13:32 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+02:13:42 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+02:14:02 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+02:14:06 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+02:14:11 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+02:14:30 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+02:14:31 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\setupTests.js
+----------------------------------------
+02:14:33 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\.gitignore
+----------------------------------------
+02:14:36 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:15:17 000:000 > npm cache clean --force
+02:15:17 000:000 > Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned
+02:15:17 000:000 > dir package.json
+02:15:16 000:000 > node --version
+npm --version
+02:16:05 000:000 > ...existing code...
+/*
+02:16:05 001:002 > Elimina cualquier línea suelta como: game
+02:16:06 001:044 > */
+
+/* CSS para intercambiar tablero
+02:16:06 003:032 > y astronautas */
+02:16:06 003:049 > .game {
+  display: grid;
+  grid
+02:16:06 006:006 > -template-columns:
+02:16:06 006:024 > repeat(2, 1fr);
+  gap:
+02:16:06 007:006 > 1rem;
+}
+
+/*
+02:16:06 010:002 > Mostrar .friends
+02:16:06 010:019 > a la
+02:16:06 010:024 > izquierda y
+02:16:06 010:036 > .game-board
+02:16:06 010:048 > a la
+02:16:06 010:053 > derecha
+02:16:06 010:061 > */
+.friends {
+  order:
+02:16:07 012:008 > 1;
+  grid-
+02:16:07 013:007 > column: 1 /
+02:16:07 013:018 > 2;
+}
+02:16:07 014:001 > .game-board
+02:16:07 016:011 > {
+  order: 2;
+02:16:07 017:011 > grid-
+02:16:07 018:007 > column: 2 / 3;
+}
+
+/*
+02:16:08 021:002 > En pantallas pequeñas, poner el
+02:16:08 021:034 > tablero arriba y astronautas abajo (opcional) */
+02:16:08 021:083 > @media screen and (max-
+02:16:08 022:023 > width: 900px)
+02:16:08 022:036 > {
+  .game {
+    grid
+02:16:08 024:008 > -template-
+02:16:08 024:018 > columns: 1fr;
+  }
+  .game
+02:16:08 026:015 > order:
+02:16:08 026:007 > -board {
+02:16:08 027:010 > 1;
+    grid-
+02:16:08 029:003 > .friends {
+    order: 2;
+    grid
+02:16:08 028:009 > column: 1;
+  }
+02:16:08 032:008 > -column: 1;
+  }
+02:16:08 033:003 > }
+...existing code...
+02:17:51 Document switched to: \response_4ca98150-4d5a-448e-92f3-3b4d6347678c\0
+----------------------------------------
+02:17:51 Document switched to: \response_751e7f6a-d44d-42b5-95a8-4cd0561ecd3e\0
+----------------------------------------
+02:17:51 Document switched to: \response_751e7f6a-d44d-42b5-95a8-4cd0561ecd3e\3
+----------------------------------------
+02:17:51 Document switched to: \response_751e7f6a-d44d-42b5-95a8-4cd0561ecd3e\1
+----------------------------------------
+02:17:51 Document switched to: \response_751e7f6a-d44d-42b5-95a8-4cd0561ecd3e\2
+----------------------------------------
+02:24:32 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+
+02:24:34 323:008 > 8
+02:24:35 323:009 > 86
+02:26:20 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
+02:27:49 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:27:52 323:009 > 869
+02:41:33 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\index.html
+----------------------------------------
+02:41:50 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\.vscode\settings.json
+----------------------------------------
+02:41:53 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\manifest.json
+----------------------------------------
+02:42:01 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\robots.txt
+----------------------------------------
+02:42:04 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+02:42:15 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+02:42:28 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+02:42:36 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+02:42:39 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:42:49 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.js
+----------------------------------------
+02:43:26 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+02:45:58 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:46:04 323:008 > 9
+02:46:04 323:009 > 90
+02:46:26 323:008 > 901
+02:46:27 323:009 > 901'
+02:46:27 323:010 > 901''
+02:46:29 323:009 > 901''0
+02:46:30 323:010 > 901''00
+02:46:43 323:009 > 901''001
+02:46:44 323:010 > 901''0010
+02:47:18 323:009 > 901''00100
+02:47:18 323:010 > 901''001009
+
+02:49:55 329:020 > 2
+02:49:55 329:021 > 28
+02:50:13 329:020 > 283
+02:50:14 329:021 > 2830
+
+02:50:35 331:009 > 9
+02:50:35 331:010 > 98
+02:50:46 331:010 > 989
+
+02:51:20 329:020 > 2
+02:51:20 329:021 > 25
+02:51:33 329:020 > 30
+02:54:23 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------

@@ -1,0 +1,10 @@
+25-10-19 23:04 Session started
+----------------------------------------
+23:13:43 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\package-lock.json
+----------------------------------------
+23:13:52 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\package.json
+----------------------------------------
+23:13:53 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\.gitignore
+----------------------------------------
+23:13:55 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------

@@ -321,7 +321,7 @@ h1 {
 .title h1 {
   z-index: 1;
   position: relative;
-  top: -150px;
+  top: -109px;
   padding-bottom: 20px;
 }
 
@@ -329,7 +329,7 @@ h1 {
   background: orange;
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
-  width: 100%;
+  width: 99%;
   z-index: 0;
   position: relative;
   top: 10px;

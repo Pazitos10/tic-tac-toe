@@ -1,0 +1,4 @@
+25-10-19 23:24 Session started
+----------------------------------------
+23:24:52 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
+----------------------------------------
