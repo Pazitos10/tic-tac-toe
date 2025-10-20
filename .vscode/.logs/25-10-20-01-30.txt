@@ -214,3 +214,15 @@ npm --version
 02:51:33 329:020 > 30
 02:54:23 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\README.md
 ----------------------------------------
+02:55:54 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:56:06 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\public\index.html
+----------------------------------------
+02:56:21 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\.vscode\.logs\25-10-20-01-30.txt
+----------------------------------------
+02:59:39 Document switched to: c:\Users\feder\OneDrive\Documents\GitHub\tic-tac-toe\tic-tac-toe\src\index.css
+----------------------------------------
+02:59:51 328:014 > rgb(255, 238, 0)
+02:59:55 328:014 > rgb(252, 244, 132)
+03:00:21 328:014 > rgb(255, 245, 112)
+03:01:10 328:014 > rgb(255, 244, 92)
