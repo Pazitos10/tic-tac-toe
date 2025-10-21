@@ -680,3 +680,32 @@ h1 {
 18:23:55 020:016 > ""
 18:24:18 020:017 > https://en.wikipedia.org/wiki/Tic-tac-toe
 18:24:22 020:068 > Learn more about Tic Tac Toe
+18:26:42 019:000 > <div>
+        <a href="https://en.wikipedia.org/wiki/Tic-tac-toe"><button>Learn more about Tic Tac Toe</button></a>
+      </div>
+18:28:32 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+18:28:36 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:28:38 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+18:29:06 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:29:13 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:29:14 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+18:29:15 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:29:17 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+18:29:40 001:041 > l
+18:29:40 001:042 > lu
+18:29:40 001:043 > luc
+18:29:40 001:044 > luch
+18:29:40 001:045 > lucha
+18:29:40 001:046 > luchad
+18:29:41 001:047 > luchado
+18:29:41 001:048 > luchador
+18:29:42 001:041 > luchador.png
