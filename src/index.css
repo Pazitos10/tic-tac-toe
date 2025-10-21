@@ -192,11 +192,11 @@ h1 {
 }
 
 .player-x {
-  margin-left: 3rem;
+  margin-left: 23rem;
 }
 
 .player-o {
-  margin-left: 23rem;
+  margin-left: 3rem;
   /* margin-top: -3rem; */
 }
 

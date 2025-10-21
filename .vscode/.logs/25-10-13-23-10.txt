@@ -1,0 +1,31 @@
+25-10-13 23:10 Session started
+----------------------------------------
+23:13:05 000:000 > + CategoryInfo          : ObjectNotFound: (npm:String) [], CommandNotFoundException
+  + FullyQualifiedErrorId : CommandNotFoundException
+23:13:41 000:000 > node
+23:13:41 000:004 > --
+23:13:41 000:007 > version
+23:13:42 000:014 > npm
+23:13:42 001:003 > --
+23:13:42 001:006 > version
+23:13:42 000:000 > npm
+23:13:42 000:003 > install
+23:18:43 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:18:59 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:19:01 Document switched to: \request_35f1e2d3-55f6-421a-82b4-0592b810bdcb\0
+----------------------------------------
+23:19:01 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\1
+----------------------------------------
+23:19:02 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:20:00 000:000 > node
+23:20:00 000:004 > --
+23:20:00 000:007 > version
+23:20:00 000:014 > npm --
+23:20:00 001:006 > version
+23:20:00 000:000 > npm install
+23:20:00 000:000 > npm install
+23:20:33 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\2
+----------------------------------------

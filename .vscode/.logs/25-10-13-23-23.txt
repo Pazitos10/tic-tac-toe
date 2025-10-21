@@ -1,0 +1,942 @@
+25-10-13 23:23 Session started
+----------------------------------------
+23:23:25 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:23:27 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:23:27 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\1
+----------------------------------------
+23:23:27 Document switched to: \request_35f1e2d3-55f6-421a-82b4-0592b810bdcb\0
+----------------------------------------
+23:23:27 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\1
+----------------------------------------
+23:23:28 Document switched to: \response_8e53e77d-e4f7-4f87-bcdf-1fb50765bcc2\0
+----------------------------------------
+23:24:48 000:000 > + CategoryInfo          : SecurityError: (:) [], PSSecurityException
+  + FullyQualifiedErrorId : UnauthorizedAccess
+23:26:03 000:000 > npm start
+23:26:03 000:000 > npm audit fix
+23:26:04 000:000 > npm audit fix
+23:35:17 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\.gitignore
+----------------------------------------
+23:35:18 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\package-lock.json
+----------------------------------------
+23:35:33 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+23:35:51 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.css
+----------------------------------------
+23:39:23 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+23:39:23 074:032 > xIsNext
+23:39:23 074:031 > tate
+23:39:23 074:030 > s.
+23:39:23 074:012 > xIsNext
+
+23:39:23 073:039 > r
+23:39:23 073:031 > rn
+23:39:23 073:021 > rnw
+23:39:23 073:014 > er
+23:39:23 073:012 > win
+23:39:23 072:021 > sta
+23:39:23 072:013 > tat
+23:39:23 071:011 > GameInf
+23:39:23 069:026 > jumpTo(i)
+23:39:23 069:021 > (i) =>
+23:39:23 069:012 > jumpTo
+23:39:23 068:025 > Click(i)
+23:39:23 068:023 > dl
+23:39:23 068:022 > ) => this.ha
+
+23:39:23 068:020 > (
+23:39:23 068:015 > Click
+23:39:23 068:012 > o
+23:39:23 067:025 > are
+23:39:23 067:022 > .sq
+23:39:23 067:020 > curren
+23:39:23 067:017 > are
+
+23:39:23 067:013 > q
+23:39:23 066:019 > ard
+
+23:39:23 066:011 > B
+
+23:39:45 194:015 > 2
+23:39:48 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+23:39:55 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+23:40:25 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+23:41:08 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.css
+----------------------------------------
+23:41:28 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+23:41:32 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\package-lock.json
+----------------------------------------
+23:41:36 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+23:41:39 000:000 > import React from 'react'
+import ReactDOM from 'react-dom/client'
+import './index.css'
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import calculateWinner from './helpers/calculateWinner'
+import Board from './components/board/Board'
+import GameInfo from './components/game-info/GameInfo'
+
+class Game extends React.Component {
+  constructor(props) {
+    super(props)
+    this.state = {
+      history: [
+        {
+          squares: Array(9).fill(null),
+        },
+      ],
+      stepNumber: 0,
+      xIsNext: true,
+    }
+  }
+
+  handleClick(i) {
+    const history = this.state.history.slice(0, this.state.stepNumber + 1)
+    const current = history[history.length - 1]
+    const squares = current.squares.slice()
+    if (calculateWinner(squares) || squares[i]) {
+      return
+    }
+    squares[i] = this.state.xIsNext ? 'X' : 'O'
+    this.setState({
+      history: history.concat([
+        {
+          squares: squares,
+        },
+      ]),
+      stepNumber: history.length,
+      xIsNext: !this.state.xIsNext,
+    })
+  }
+
+  jumpTo(step) {
+    console.log(step)
+    this.setState({
+      stepNumber: step,
+      xIsNext: step % 2 === 0,
+    })
+  }
+
+  render() {
+    const history = this.state.history
+    const current = history[this.state.stepNumber]
+    const winner = calculateWinner(current.squares)
+    let status
+    if (winner) {
+      status = 'Winner: ' + winner
+    } else {
+      status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+    }
+    return (
+      <React.Fragment>
+        <div className="title">
+          <div className="shadow"></div>
+          <h1>Tic Tac Toe</h1>
+        </div>
+        <section className="game">
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+        </section>
+      </React.Fragment>
+    )
+  }
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'))
+root.render(<Router basename={process.env.REACT_APP_URI}>
+  <Routes>
+    <Route path="/" element={<Game />} />
+  </Routes>
+</Router>)
+23:41:39 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+
+:root {
+  --game-font: "Seymour One", sans-serif;
+  --speech-font: "Sofia Sans", sans-serif;
+  --dark-purple: rgb(18, 22, 75);
+  --dark-blue: rgb(42, 118, 180);
+  --light-blue: rgba(121, 185, 255);
+  --white: rgb(255, 255, 255);
+  --light-grey: rgb(221, 221, 221);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  min-height: 100%;
+}
+body {
+  -ms-overflow-style: none; /* for Internet Explorer, Edge */
+  scrollbar-width: none; /* for Firefox */
+  overflow-y: scroll;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+}
+body::-webkit-scrollbar {
+  display: none; /* for Chrome, Safari, and Opera */
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+img {
+  display: block;
+}
+
+ul,
+ol,
+li {
+  padding: 0;
+  margin: 0;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+main {
+  position: relative;
+  min-height: 100%;
+  background-color: var(--light-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+h1 {
+  font-family: var(--game-font);
+  color: var(--dark-purple);
+  font-size: 6vw;
+  letter-spacing: 1px;
+  padding: 1rem 1rem 6rem 1rem;
+}
+.game-board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--white);
+  transition:
+    margin-top 0.3s ease,
+    margin-left 0.3s ease,
+    box-shadow 0.3s ease;
+  background: var(--light-blue);
+}
+.game-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+.restart, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+ position: relative;
+}
+
+.player-x {
+  margin-left: 23rem;
+}
+
+.player-o {
+  margin-left: 3rem;
+  /* margin-top: -3rem; */
+}
+
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: orange;
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 10px;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  /* position: relative;
+  top: -10px; */
+}
+
+.rules {
+  text-decoration: none;
+}
+23:41:55 074:032 > jumpTo(i)
+23:41:55 074:032 > jumpTo(i)
+23:41:55 074:021 > (i) =>
+23:41:55 074:021 > (i) =>
+23:41:55 074:012 > jumpTo
+23:41:55 074:012 > jumpTo
+23:41:55 073:025 > Click(i)
+23:41:55 073:025 > Click(i)
+23:41:55 073:024 > dl
+23:41:55 073:024 > dl
+23:41:55 073:022 > s.ha
+23:41:55 073:022 > s.ha
+23:41:55 073:020 > (i) => th
+23:41:55 073:020 > (i) => th
+23:41:55 073:016 > Click
+23:41:55 073:016 > Click
+
+23:41:55 073:012 > o
+23:41:55 073:012 > oo
+23:41:55 072:025 > are
+23:41:55 072:025 > are
+23:41:55 072:024 > .sq
+23:41:55 072:024 > .sq
+23:41:55 072:020 > curren
+23:41:55 072:020 > curren
+23:41:55 072:017 > are
+23:41:55 072:017 > are
+
+23:41:55 072:013 > q
+23:41:55 071:019 > ard
+23:41:55 072:013 > q
+
+23:41:55 071:011 > B
+23:41:55 071:019 > ard
+23:41:55 069:032 > state.xIsNext
+23:41:55 071:011 > B
+23:41:55 069:012 > xIsNext
+23:41:55 069:032 > state.xIsNext
+
+23:41:55 068:039 > r
+23:41:55 069:012 > xIsNext
+23:41:55 068:036 > n
+23:41:55 068:039 > nr
+23:41:55 068:036 > nrn
+23:41:55 068:021 > nrnw
+23:41:55 068:021 > nrnww
+23:41:55 068:014 > ner
+23:41:55 068:014 > ner
+23:41:55 068:012 > wi
+23:41:55 068:012 > wi
+23:41:55 067:028 > at
+
+23:41:55 067:021 > s
+23:41:55 067:028 > at
+23:41:55 067:013 > tat
+23:41:55 067:021 > s
+23:41:55 067:013 > tat
+23:41:55 066:011 > GameInf
+23:41:55 066:011 > GameInf
+23:42:11 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.css
+----------------------------------------
+23:42:14 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\package-lock.json
+----------------------------------------
+23:42:39 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.css
+----------------------------------------
+
+23:42:39 198:015 > 2
+23:42:44 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+
+:root {
+  --game-font: "Seymour One", sans-serif;
+  --speech-font: "Sofia Sans", sans-serif;
+  --dark-purple: rgb(18, 22, 75);
+  --dark-blue: rgb(42, 118, 180);
+  --light-blue: rgba(121, 185, 255);
+  --white: rgb(255, 255, 255);
+  --light-grey: rgb(221, 221, 221);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+html {
+  min-height: 100%;
+}
+body {
+  -ms-overflow-style: none; /* for Internet Explorer, Edge */
+  scrollbar-width: none; /* for Firefox */
+  overflow-y: scroll;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+}
+body::-webkit-scrollbar {
+  display: none; /* for Chrome, Safari, and Opera */
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+img {
+  display: block;
+}
+
+ul,
+ol,
+li {
+  padding: 0;
+  margin: 0;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+main {
+  position: relative;
+  min-height: 100%;
+  background-color: var(--light-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+h1 {
+  font-family: var(--game-font);
+  color: var(--dark-purple);
+  font-size: 6vw;
+  letter-spacing: 1px;
+  padding: 1rem 1rem 6rem 1rem;
+}
+.game-board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--white);
+  transition:
+    margin-top 0.3s ease,
+    margin-left 0.3s ease,
+    box-shadow 0.3s ease;
+  background: var(--light-blue);
+}
+.game-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+.restart, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+ position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: orange;
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 10px;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  /* position: relative;
+  top: -10px; */
+}
+
+.rules {
+  text-decoration: none;
+}
+23:43:01 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\package-lock.json
+----------------------------------------

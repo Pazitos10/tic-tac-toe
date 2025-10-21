@@ -1,0 +1,151 @@
+18:07:07 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\package-lock.json
+----------------------------------------
+25-10-21 18:07 Session started
+----------------------------------------
+18:07:17 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:07:18 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:07:19 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+18:10:09 074:032 > xIsNext
+18:10:09 074:031 > tate
+18:10:09 074:030 > s.
+18:10:09 074:012 > xIsNext
+
+18:10:09 073:039 > r
+18:10:09 073:023 > rn
+18:10:09 073:021 > rnw
+18:10:09 073:017 > nner
+18:10:09 073:012 > w
+18:10:09 072:033 > tu
+
+18:10:09 072:030 > t
+18:10:09 072:016 > tu
+18:10:09 072:013 > t
+18:10:09 071:014 > meInfo
+
+18:10:09 071:011 > G
+18:10:09 069:032 > jumpTo(i)
+18:10:09 069:021 > (i) =>
+18:10:09 069:012 > jumpTo
+18:10:09 068:025 > Click(i)
+18:10:09 068:024 > dl
+18:10:09 068:022 > ) => this.ha
+
+18:10:09 068:020 > (
+18:10:09 068:015 > Click
+18:10:09 068:012 > o
+18:10:09 067:025 > are
+18:10:09 067:022 > .sq
+18:10:09 067:020 > curren
+18:10:09 067:017 > are
+
+18:10:09 067:013 > q
+18:10:09 066:019 > ard
+
+18:10:09 066:011 > B
+
+18:10:13 194:015 > 2
+18:10:46 000:000 > import React from 'react'
+import ReactDOM from 'react-dom/client'
+import './index.css'
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import calculateWinner from './helpers/calculateWinner'
+import Board from './components/board/Board'
+import GameInfo from './components/game-info/GameInfo'
+
+class Game extends React.Component {
+  constructor(props) {
+    super(props)
+    this.state = {
+      history: [
+        {
+          squares: Array(9).fill(null),
+        },
+      ],
+      stepNumber: 0,
+      xIsNext: true,
+    }
+  }
+
+  handleClick(i) {
+    const history = this.state.history.slice(0, this.state.stepNumber + 1)
+    const current = history[history.length - 1]
+    const squares = current.squares.slice()
+    if (calculateWinner(squares) || squares[i]) {
+      return
+    }
+    squares[i] = this.state.xIsNext ? 'X' : 'O'
+    this.setState({
+      history: history.concat([
+        {
+          squares: squares,
+        },
+      ]),
+      stepNumber: history.length,
+      xIsNext: !this.state.xIsNext,
+    })
+  }
+
+  jumpTo(step) {
+    console.log(step)
+    this.setState({
+      stepNumber: step,
+      xIsNext: step % 2 === 0,
+    })
+  }
+
+  render() {
+    const history = this.state.history
+    const current = history[this.state.stepNumber]
+    const winner = calculateWinner(current.squares)
+    let status
+    if (winner) {
+      status = 'Winner: ' + winner
+    } else {
+      status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+    }
+    return (
+      <React.Fragment>
+        <div className="title">
+          <div className="shadow"></div>
+          <h1>Tic Tac Toe</h1>
+        </div>
+        <section className="game">
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+        </section>
+      </React.Fragment>
+    )
+  }
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'))
+root.render(<Router basename={process.env.REACT_APP_URI}>
+  <Routes>
+    <Route path="/" element={<Game />} />
+  </Routes>
+</Router>)
+18:10:46 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.css
+----------------------------------------
+18:10:50 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+18:11:12 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+18:11:12 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
