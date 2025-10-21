@@ -518,3 +518,165 @@ h1 {
 18:18:26 328:014 > rgb(217, 255, 0)
 18:18:30 328:014 > rgb(251, 255, 0)
 18:18:30 328:014 > rgb(251, 255, 0)
+18:20:29 194:000 > margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: rgb(251, 255, 0);
+18:21:35 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:21:47 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+18:22:38 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:22:55 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+18:23:00 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\index.js
+----------------------------------------
+18:23:11 Document switched to: c:\Users\cavi\Taller\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+18:23:45 019:006 > >
+18:23:45 019:006 > ><
+18:23:47 019:007 > ></
+18:23:49 019:007 > ></d
+18:23:49 019:008 > ></di
+18:23:50 019:009 > ></div
+18:23:50 019:010 > ></div>
+18:23:50 019:011 > </div>
+18:23:52 020:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+18:23:55 020:043 > "
+18:23:55 020:016 > ""
+18:24:18 020:017 > https://en.wikipedia.org/wiki/Tic-tac-toe
+18:24:22 020:068 > Learn more about Tic Tac Toe
