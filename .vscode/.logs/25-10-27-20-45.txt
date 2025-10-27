@@ -1,0 +1,33 @@
+25-10-27 20:45 Session started
+----------------------------------------
+20:46:15 Document switched to: /home/Maia/tic-tac-toe/src/components/square/Square.js
+----------------------------------------
+20:46:17 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:47:02 Document switched to: /home/Maia/tic-tac-toe/src/reportWebVitals.js
+----------------------------------------
+20:47:04 Document switched to: /home/Maia/tic-tac-toe/src/setupTests.js
+----------------------------------------
+20:47:05 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:47:09 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+20:47:42 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:47:43 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+20:47:44 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:48:23 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:48:38 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+20:48:52 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:49:06 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:49:40 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
