@@ -47,3 +47,336 @@
 20:52:07 328:014 > rgb(255, 223, 42)
 20:52:09 328:014 > rgb(255, 251, 42)
 20:52:13 328:014 > rgb(255, 252, 59)
+20:52:50 328:000 > background: rgb(255, 252, 59);
+20:53:41 Document switched to: /home/Maia/tic-tac-toe/src/index.js
+----------------------------------------
+20:53:45 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:54:47 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+20:54:57 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+20:55:02 020:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+20:55:12 020:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+
+20:55:17 020:073 > R
+20:55:18 020:074 > Re
+20:55:18 020:075 > Reg
+20:55:18 020:076 > Regl
+20:55:18 020:077 > Regla
+20:55:18 020:078 > Reglas
+20:55:19 020:080 > Reglas d
+20:55:19 020:081 > Reglas de
+20:55:19 020:082 > Reglas del
+20:55:19 020:084 > Reglas del j
+20:55:19 020:085 > Reglas del ju
+20:55:19 020:086 > Reglas del jue
+20:55:19 020:087 > Reglas del jueg
+20:55:19 020:088 > Reglas del juego
+20:55:28 020:000 > </section>
+20:56:01 020:004 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+20:56:20 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+20:56:26 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:56:28 020:004 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+20:56:38 020:004 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”>
+20:56:58 014:008 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”>
+20:57:02 020:000 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+20:57:17 020:100 > </section>
+20:57:36 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+20:57:41 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:57:57 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+20:58:03 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+20:58:11 019:102 > </div>
+20:58:11 018:102 > <img src={Player2}/>
+20:58:12 017:102 > <img src={Player1}/>
+20:58:12 016:102 > <div className='friends'>
+20:58:12 015:102 > )}
+20:58:12 014:102 > <h3 className="player-o">Wohoo! I made it!</h3>
+20:58:13 013:104 > ) : (
+20:58:13 012:104 > <h3 className="player-x">Nice! I won! </h3>
+20:58:13 011:104 > ) : winner && status === 'Winner: X' ? (
+20:58:13 010:104 > <h3 className="player-o">Now you, player O! </h3>
+20:58:13 009:104 > ) : !xIsNext && !winner ? (
+20:58:13 008:104 > <h3 className="player-x">It's your turn, player X</h3>
+20:58:14 007:104 > {xIsNext && !winner ? (
+20:58:14 006:102 > <section className="game-information">
+20:58:16 005:000 > <section className="game-information">
+20:58:16 006:000 > {xIsNext && !winner ? (
+20:58:16 007:000 > <h3 className="player-x">It's your turn, player X</h3>
+20:58:16 008:000 > ) : !xIsNext && !winner ? (
+20:58:16 009:000 > <h3 className="player-o">Now you, player O! </h3>
+20:58:16 010:000 > ) : winner && status === 'Winner: X' ? (
+20:58:16 011:000 > <h3 className="player-x">Nice! I won! </h3>
+20:58:16 012:000 > ) : (
+20:58:16 013:000 > <h3 className="player-o">Wohoo! I made it!</h3>
+20:58:16 014:000 > )}
+20:58:16 015:000 > <div className='friends'>
+20:58:16 016:000 > <img src={Player1}/>
+20:58:16 017:000 > <img src={Player2}/>
+20:58:17 018:000 > </div>
+20:58:17 019:000 > </section>
+20:58:17 020:000 > )
+
+20:58:17 021:000 > }
+
+20:58:19 022:096 > }
+
+20:58:19 021:096 > )
+20:58:20 020:096 > </section>
+
+20:58:51 019:006 > <
+20:58:53 019:007 > <h
+20:58:55 019:008 > <hr
+20:58:56 019:009 > <hre
+20:58:56 019:010 > <href
+20:58:58 019:007 > href
+20:58:59 019:007 > a
+20:59:00 019:007 > aa
+20:59:01 019:008 > aa>
+20:59:01 019:009 > </a>
+20:59:03 019:009 > h
+20:59:04 019:010 > hr
+20:59:04 019:011 > hre
+20:59:04 019:012 > href
+20:59:14 019:008 > hrefh
+20:59:15 019:009 > hrefh h
+20:59:16 019:010 > hrefh hr
+20:59:16 019:011 > hrefh hre
+20:59:16 019:012 > hrefh href
+20:59:19 019:013 > hrefh href=
+20:59:20 019:014 > ""
+20:59:20 019:015 > "
+20:59:26 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+20:59:34 019:065 > >
+20:59:35 019:065 > ><
+20:59:36 019:066 > ><<
+20:59:37 019:066 > ><<>
+20:59:37 019:067 > </>
+20:59:38 019:066 > b
+20:59:38 019:067 > bu
+20:59:38 019:068 > but
+20:59:38 019:069 > butt
+20:59:38 019:070 > butto
+20:59:38 019:071 > button
+20:59:39 019:066 > button
+20:59:41 019:073 > <
+20:59:42 019:074 > <>
+20:59:43 019:074 > <>/
+20:59:43 019:075 > <>/b
+20:59:43 019:076 > <>/bu
+20:59:44 019:077 > <>/but
+20:59:44 019:078 > <>/butt
+20:59:44 019:079 > <>/butto
+20:59:44 019:080 > <>/button
+20:59:46 019:075 > button
+20:59:57 019:073 > "
+20:59:57 019:074 > ""
+20:59:58 019:074 > ""R
+20:59:58 019:075 > ""Re
+20:59:58 019:076 > ""Reg
+20:59:59 019:077 > ""Regl
+20:59:59 019:078 > ""Regla
+20:59:59 019:079 > ""Reglas
+20:59:59 019:081 > ""Reglas d
+20:59:59 019:082 > ""Reglas de
+20:59:59 019:083 > ""Reglas del
+21:00:00 019:085 > ""Reglas del j
+21:00:00 019:086 > ""Reglas del ju
+21:00:00 019:087 > ""Reglas del jue
+21:00:00 019:088 > ""Reglas del jueg
+21:00:00 019:089 > ""Reglas del juego
+21:00:53 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:01:01 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:01:22 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:01:24 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:01:46 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:01:49 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:01:51 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:04:20 019:000 > </section>
+21:04:21 020:102 > </section>
+21:04:30 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:04:35 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:04:37 019:073 >  c
+21:04:37 019:074 >  cl
+21:04:38 019:075 >  cla
+21:04:38 019:076 >  clas
+21:04:38 019:077 >  class
+21:04:39 019:073 > className=''
+21:04:41 019:084 > r
+21:04:41 019:085 > re
+21:04:41 019:086 > res
+21:04:41 019:087 > rest
+21:04:41 019:088 > resta
+21:04:41 019:089 > restar
+21:04:41 019:090 > restart
+21:05:02 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:05:09 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:05:17 019:122 > </div>
+21:05:36 018:000 > </div>
+21:07:05 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:07:06 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:07:07 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:07:20 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:07:29 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:07:30 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:07:34 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:07:35 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:07:47 019:000 > </section>
+
+21:07:50 020:004 > >
+21:07:51 020:004 > ><
+21:07:51 020:005 > ><>
+21:07:51 020:006 > </>
+21:07:52 020:005 > s
+21:07:52 020:006 > se
+21:07:53 020:007 > sec
+21:07:53 020:005 > section
+21:07:55 020:015 > s
+21:07:55 020:016 > se
+21:07:56 020:015 > section
+21:08:00 023:122 > </section>
+21:08:01 021:122 > <section>
+21:08:02 020:000 > <section>
+21:08:13 020:000 > <section>
+21:08:14 023:000 > </section>
+21:08:14 021:122 > <section>
+21:08:15 020:000 > <section>
+21:08:16 022:000 > </section>
+21:08:16 020:015 > se
+21:08:17 020:005 > sec
+21:08:18 020:004 > >
+21:08:18 020:122 > </section>
+
+21:08:26 019:006 > >
+21:08:27 019:006 > ><
+21:08:27 019:007 > ><>
+21:08:27 019:008 > </>
+21:08:29 019:007 > b
+21:08:29 019:008 > br
+21:08:31 019:012 > brb
+21:08:32 019:013 > brbr
+21:08:46 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:09:44 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:09:46 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:09:49 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+
+21:09:53 025:025 > g
+21:09:53 025:026 > ga
+21:09:54 025:027 > gam
+21:09:54 025:028 > game
+21:09:56 025:029 > games
+21:09:56 025:030 > gamese
+21:09:57 025:031 > gamesec
+21:09:57 025:032 > gamesect
+21:09:57 025:033 > gamesecti
+21:09:57 025:034 > gamesectio
+21:09:57 025:035 > gamesection
+21:09:59 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:10:04 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:10:05 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:10:12 020:084 > player-x
+21:10:13 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:10:15 025:025 > restart
+21:10:17 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:10:32 020:084 > restart
+21:10:37 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:11:10 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+21:11:26 022:004 > >
+21:11:27 022:004 > ><
+21:11:27 022:005 > ><>
+21:11:27 022:006 > </>
+21:11:28 022:005 > s
+21:11:29 022:006 > se
+21:11:29 022:007 > sec
+21:11:29 022:008 > sect
+21:11:29 022:009 > secti
+21:11:30 022:010 > sectio
+21:11:30 022:011 > section
+21:11:30 022:005 > section
+21:11:37 022:015 > s
+21:11:37 022:016 > se
+21:11:37 022:017 > sec
+21:11:37 022:018 > sect
+21:11:38 022:019 > secti
+21:11:38 022:020 > sectio
+21:11:38 022:021 > section
+21:11:53 023:006 > <br></br>
+21:12:15 024:013 > ></
+21:12:15 005:005 > ><
+21:12:30 023:016 > a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='restart'>Reglas del juego</button></a>
+
+21:12:35 023:133 > s
+21:12:35 023:134 > se
+21:12:35 023:135 > sec
+21:12:36 023:136 > sect
+21:12:36 023:137 > secti
+21:12:36 023:138 > sectio
+21:12:36 023:139 > section
+21:12:38 023:133 > section
+21:13:03 022:000 > <br></br>
+21:13:04 023:133 > section
+21:13:13 023:016 > </>
+21:13:26 024:008 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='restart'>Reglas del juego</button></a>
+21:13:46 025:017 > </section>
+21:13:46 024:017 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='restart'>Reglas del juego</button></a>
+
+21:13:51 025:014 > >
+21:13:52 025:014 > ><
+21:13:52 025:015 > ><>
+21:13:52 025:016 > </>
+21:14:36 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:14:48 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:14:56 020:015 > className="game-information"
+21:15:07 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:15:09 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+21:15:11 020:031 > i
+21:15:12 020:032 > in
+21:15:12 020:033 > inf
+21:15:12 020:034 > info
+21:15:29 Document switched to: /home/Maia/tic-tac-toe/src/index.css
+----------------------------------------
+21:15:43 Document switched to: /home/Maia/tic-tac-toe/src/components/board/Board.js
+----------------------------------------
+21:16:03 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+21:16:06 020:026 > game-section

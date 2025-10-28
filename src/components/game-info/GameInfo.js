@@ -3,7 +3,7 @@ import Player2 from '../../assets/images/astronauta-2.webp'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
-    <section className="game-information">
+    <><section className="game-information">
       {xIsNext && !winner ? (
         <h3 className="player-x">It's your turn, player X</h3>
       ) : !xIsNext && !winner ? (
@@ -14,10 +14,14 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <h3 className="player-o">Wohoo! I made it!</h3>
       )}
       <div className='friends'>
-        <img src={Player1}/>
-        <img src={Player2}/>
+        <img src={Player1} />
+        <img src={Player2} />
       </div>
-    </section>
+      <section className="game-section">
+          <br></br>
+          <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='restart'>Reglas del juego</button></a>
+      </section>
+    </section></>
   )
 }
 
