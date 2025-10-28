@@ -380,3 +380,33 @@
 21:16:03 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
 ----------------------------------------
 21:16:06 020:026 > game-section
+21:17:43 005:000 > <><section className="game-information">
+      {xIsNext && !winner ? (
+        <h3 className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 className="player-o">Wohoo! I made it!</h3>
+      )}
+      <div className='friends'>
+        <img src={Player1} />
+        <img src={Player2} />
+      </div>
+      <section className="game-section">
+          <br></br>
+          <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='restart'>Reglas del juego</button></a>
+      </section>
+    </section></>
+21:20:19 Document switched to: /home/Maia/tic-tac-toe/src/components/game-info/GameInfo.js
+----------------------------------------
+
+21:20:29 001:041 > l
+21:20:29 001:042 > lu
+21:20:29 001:043 > luc
+21:20:29 001:044 > luch
+21:20:29 001:045 > lucha
+21:20:29 001:046 > luchad
+21:20:30 001:047 > luchadr
+21:20:30 001:041 > luchador.png
