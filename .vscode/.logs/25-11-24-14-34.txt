@@ -967,3 +967,20 @@ return
 15:58:17 126:012 > re
 15:58:18 126:011 > relative
 15:58:36 126:000 > text-align: center;
+16:00:07 126:000 > }
+16:00:17 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:00:22 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+16:00:42 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+16:00:57 001:053 > -
+16:00:58 001:054 > -a
+16:00:58 001:041 > astronauta-2-amarillo.webp
+16:01:10 001:054 > n
+16:01:10 001:055 > na
+16:01:10 001:056 > nar
+16:01:11 001:057 > nara
+16:01:11 001:058 > naran
+16:01:11 001:041 > astronauta-2-naranja.webp
