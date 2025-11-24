@@ -1,0 +1,584 @@
+25-11-24 14:34 Session started
+----------------------------------------
+14:35:41 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\README.md
+----------------------------------------
+14:38:48 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\package.json
+----------------------------------------
+14:38:57 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\README.md
+----------------------------------------
+14:43:05 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\robots.txt
+----------------------------------------
+14:43:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\.vscode\.logs\25-11-24-14-34.txt
+----------------------------------------
+14:44:37 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\README.md
+----------------------------------------
+14:57:01 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+14:57:14 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+14:57:41 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+14:57:58 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+14:58:00 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+14:58:06 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+14:58:16 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\.vscode\settings.json
+----------------------------------------
+14:58:27 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+14:58:35 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+14:59:15 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+14:59:21 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+14:59:23 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+14:59:44 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+14:59:53 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\manifest.json
+----------------------------------------
+
+15:00:05 010:018 > 5
+15:00:05 010:019 > 51
+15:00:05 010:020 > 512
+
+15:00:07 015:018 > 1
+15:00:07 015:019 > 19
+15:00:08 015:020 > 192
+15:00:12 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\README.md
+----------------------------------------
+15:00:40 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\manifest.json
+----------------------------------------
+15:00:42 015:018 > 512
+15:00:43 010:018 > 192
+15:00:46 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+
+15:01:00 012:054 > 5
+15:01:00 012:055 > 51
+15:01:01 012:056 > 512
+15:01:26 012:054 > 192
+15:01:47 012:054 > 5
+15:01:47 012:055 > 51
+15:01:48 012:056 > 512
+15:02:12 012:054 > 192
+15:02:23 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\robots.txt
+----------------------------------------
+15:02:31 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\.vscode\settings.json
+----------------------------------------
+15:02:42 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\package-lock.json
+----------------------------------------
+15:03:06 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:04:07 098:015 > l
+15:04:07 098:016 > le
+15:04:07 098:017 > lef
+15:04:07 098:018 > left
+15:04:11 098:015 > center
+15:04:19 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:04:59 000:000 > <!
+15:04:59 000:002 > --
+15:04:59 000:004 > HTML
+15:04:59 000:009 > -->
+<div
+15:04:59 001:004 > class
+15:04:59 001:010 > ="layout">
+  <div
+15:04:59 002:006 > class=
+15:04:59 002:013 > "board">
+15:04:59 002:021 > <!
+15:04:59 003:006 > --
+15:04:59 003:008 > ...tablero... --
+15:04:59 003:025 > >
+  </div>
+15:04:59 004:008 > <div class
+15:04:59 005:012 > ="astronauts">
+15:04:59 005:026 > <!
+15:05:00 006:006 > --
+15:05:00 006:008 > ...astronautas...
+15:05:00 006:026 > -->
+15:05:00 006:030 > </div>
+15:05:00 007:008 > </div>
+15:05:00 000:000 > /* CSS */
+15:05:00 000:009 > .layout
+
+15:05:00 001:007 > {
+15:05:00 001:009 > display:
+15:05:00 002:010 > flex;
+15:05:00 002:016 > /*
+15:05:00 002:030 > fila:
+15:05:00 002:036 > izquierda
+15:05:00 002:046 > ->
+15:05:00 002:049 > derecha
+15:05:00 002:057 > */
+15:05:00 002:060 > align
+15:05:00 003:007 > -items:
+15:05:00 003:014 > flex
+15:05:00 003:019 > -start;
+15:05:00 003:026 > /*
+15:05:00 003:030 > alinear arriba */
+15:05:00 003:048 > gap:
+15:05:00 004:006 > 16px;
+15:05:00 004:012 > /* espacio
+15:05:00 004:038 > entre
+15:05:00 004:044 > columnas
+15:05:01 004:053 > */
+
+15:05:01 004:056 > }
+15:05:01 005:001 > /* Panel
+15:05:01 007:008 > izquierdo
+15:05:01 007:018 > (tablero) */
+15:05:01 007:031 > .board
+
+15:05:01 008:006 > {
+15:05:01 008:008 > flex: 1
+15:05:01 009:009 > 1 auto;
+15:05:01 009:017 > /*
+15:05:01 009:030 > ocupa el
+15:05:01 009:039 > resto
+15:05:01 009:045 > del espacio
+15:05:01 009:057 > */
+15:05:01 009:060 > max
+15:05:01 010:005 > -width:
+15:05:01 010:012 > 800px;
+15:05:01 010:019 > /* opcional:
+15:05:01 010:040 > limitar ancho
+15:05:01 010:054 > */
+15:05:01 010:057 > }
+
+/*
+15:05:01 013:002 > Panel
+15:05:01 013:008 > derecho (astronautas)
+15:05:01 013:030 > */
+15:05:02 013:033 > .astronauts {
+15:05:02 014:013 > width:
+15:05:02 015:008 > 240px;
+15:05:02 015:015 > /*
+15:05:02 015:030 > ancho
+15:05:02 015:036 > fijo
+15:05:02 015:041 > para
+15:05:02 015:046 > la
+15:05:02 015:049 > columna
+15:05:02 015:057 > derecha */
+15:05:02 015:068 > flex: 0
+
+15:05:02 016:009 > 0
+15:05:02 016:011 > 240px;
+}
+15:05:02 017:001 > /*
+15:05:02 019:002 > Responsivo:
+15:05:02 019:014 > en
+15:05:02 019:017 > pantallas pequeñas apilar
+15:05:02 019:043 > verticalmente
+15:05:02 019:057 > */
+15:05:02 019:060 > @media
+15:05:02 020:006 > (max-
+15:05:02 020:012 > width: 700px) {
+  .layout { flex-direction: column; }
+  .astronauts { width: 100%; flex: 0 0 auto; }
+}
+15:05:02 000:000 > /* CSS */
+.layout {
+  display: flex;            /* fila: izquierda -> derecha */
+  align-items: flex-start;  /* alinear arriba */
+  gap: 16px;                /* espacio entre columnas */
+}
+
+/* Panel izquierdo (tablero) */
+.board {
+  flex: 1 1 auto;           /* ocupa el resto del espacio */
+  max-width: 800px;         /* opcional: limitar ancho */
+}
+
+/* Panel derecho (astronautas) */
+.astronauts {
+  width: 240px;             /* ancho fijo para la columna derecha */
+  flex: 0 0 240px;
+}
+
+/* Responsivo: en pantallas pequeñas apilar verticalmente */
+@media (max-width: 700px)
+15:05:02 020:025 > {
+  .layout { flex
+15:05:02 021:016 > -direction: column; }
+15:05:02 021:037 > .astronauts { width:
+15:05:03 022:022 > 100%; flex: 0 0
+15:05:03 022:038 > auto; }
+}
+15:05:44 000:000 > /* ...existing code... */
+
+/*
+15:05:49 002:002 > layout: tablero a la izquierda, panel lateral (astronautas/moves) a la derecha */
+.layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+/* panel del tablero: ocupa el espacio principal */
+.board-panel {
+    flex: 1 1 auto;
+    min-width: 300px;
+    max-width: 900px;
+}
+
+/* panel derecho: ancho fijo para "astronautas" y movimientos */
+.side-panel {
+    flex: 0 0 280px; /* ajusta ancho según necesidad */
+    width: 280px;
+}
+
+/* responsivo: en pantallas pequeñas apilar verticalmente */
+@media (max-width: 800px) {
+    .layout {
+        flex-direction: column;
+    }
+    .side-panel {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+}
+
+/* ...existing code... */
+15:05:51 000:000 > // ...existing code...
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import Board from './components/board/Board';
+import GameInfo from './components/game-info/GameInfo';
+import Moves from './components/moves/Moves';
+// ...existing code...
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+    <div className="layout">
+      <div className="board-panel">
+        <Board />
+      </div>
+      <div className="side-panel">
+        <GameInfo />
+        <Moves />
+      </div>
+    </div>
+  </React.StrictMode>
+);
+
+// ...existing code...
+15:06:21 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+15:06:43 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:07:13 000:000 > /* ...existing code... */
+
+/* layout: tablero
+15:07:14 002:018 > a la izquierda, panel lateral a la derecha */
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 16px;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.board-panel {
+  flex: 1 1 auto;
+  min-width: 300px;
+}
+
+.side-panel {
+  flex: 0 0 280px;
+  width: 280px;
+}
+
+/* responsivo: apilar en pantallas pequeñas */
+@media (max-width: 800px) {
+  .layout { flex-direction: column; }
+  .side-panel { width: 100%; flex: 0 0 auto; }
+}
+
+/* ...existing code... */
+15:07:17 000:000 > // ...existing code...
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import './index.css';
+import Board from './components/board/Board';
+import GameInfo from './components/game-info/GameInfo';
+import Moves from './components/moves/Moves';
+// ...existing code...
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(
+  <React.StrictMode>
+    <div className="layout">
+      <div className="board-panel">
+        <Board />
+      </div>
+      <div className="side-panel">
+        <GameInfo />
+        <Moves />
+      </div>
+    </div>
+  </React.StrictMode>
+);
+
+// ...existing code...
+15:08:29 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:09:14 000:000 > // ...existing code...
+    return
+15:09:16 001:010 > (
+      <React.Fragment>
+        <div className="title">
+          <div className="shadow"></div>
+          <h1>Tic Tac Toe</h1>
+        </div>
+
+-       <section className="game">
+-         <GameInfo
+-           status={status}
+-           winner={winner}
+-           xIsNext={this.state.xIsNext}
+-         />
+-         <Board
+-           squares={current.squares}
+-           onClick={(i) => this.handleClick(i)}
+-           jumpTo={(i) => this.jumpTo(i)}
+-         />
+-       </section>
++       <div className="layout">
++         <div className="board-panel">
++           <Board
++             squares={current.squares}
++             onClick={(i) => this.handleClick(i)}
++             jumpTo={(i) => this.jumpTo(i)}
++           />
++         </div>
++         <aside className="side-panel">
++           <GameInfo
++             status={status}
++             winner={winner}
++             xIsNext={this.state.xIsNext}
++           />
++         </aside>
++       </div>
+      </React.Fragment>
+    )
+  }
+// ...existing code...
+15:09:20 000:000 > /* ...existing code... */
+.layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 16px;
+}
+
+.board-panel {
+  flex: 1 1 auto;
+  min-width: 280px;
+}
+
+.side-panel {
+  flex: 0 0 280px;
+  width: 280px;
+}
+
+/* mantener comport. responsivo */
+@media (max-width: 900px) {
+  .layout { flex-direction: column; }
+  .side-panel { width: 100%; flex: 0 0 auto; }
+}
+/* ...existing code... */
+15:10:05 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:11:12 194:015 > 4
+15:11:56 194:015 > 42
+15:12:00 194:015 > 421
+
+15:12:20 158:015 > l
+15:12:20 158:016 > le
+15:12:21 158:017 > lef
+15:12:21 158:018 > left
+15:12:32 158:015 > center
+15:14:22 000:000 > /* ...existing code... */
+
+.game {
+  /* cambiar grid por flex: tablero (crece) a
+15:14:23 003:045 > la izquierda, info a la derecha */
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  max-width: 1200px;
+  width: 100%;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.game-board {
+  /* el panel del tablero debe crecer y ocupar el espacio disponible */
+  flex: 1 1 auto;
+  min-width: 280px;
+}
+
+.game-info {
+  /* quitar posicion absoluta para que quede en la columna derecha */
+  position: static;
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 280px; /* ancho fijo para "astronautas" */
+  width: 280px;
+  margin: 0;
+}
+
+/* responsivo: en pantallas pequeñas apilar verticalmente */
+@media screen and (max-width: 900px) {
+  .game {
+    flex-direction: column;
+    margin-bottom: 3rem;
+  }
+  .game-info {
+    width: 100%;
+    flex: 0 0 auto;
+  }
+}
+
+/* ...existing code... */
+
+15:15:11 154:011 > f
+15:15:12 154:012 > fe
+15:15:12 154:012 > fel
+15:15:12 154:013 > fele
+15:15:13 154:014 > felex
+15:15:51 Document switched to: \response_d6e3d82e-789e-4d79-b3f5-71a4fee0613b\0
+----------------------------------------
+15:16:05 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:16:47 154:012 > felexe
+15:16:47 154:011 > grid
+15:19:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:19:49 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\manifest.json
+----------------------------------------
+15:20:04 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:20:35 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:21:01 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:21:21 155:032 > 1
+15:21:23 155:035 > 12
+15:21:39 155:032 > 122
+15:21:40 155:035 > 1221
+15:21:54 155:035 > 12212
+15:21:58 155:032 > 122121
+15:22:01 155:032 > 1221210
+15:22:06 155:032 > 1221210-
+15:22:06 155:033 > 1221210-1
+15:22:10 155:036 > 1221210-10
+15:22:16 155:032 > 1221210-100
+15:22:18 155:035 > 1221210-1002
+15:22:21 155:032 > 1221210-10021
+15:22:23 155:032 > 1221210-100212
+15:22:24 155:035 > 1221210-1002121
+
+15:22:40 186:012 > d
+15:22:42 186:012 > df
+15:22:43 186:013 > dfl
+15:22:43 186:014 > dfle
+15:22:43 186:015 > dflex
+15:22:47 186:012 > dflexd
+15:22:47 186:012 > absolute
+
+15:23:57 155:032 > 1
+15:24:01 155:035 > 10
+15:24:02 155:036 > 10.
+15:24:03 155:037 > 10.7
+15:24:42 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:25:45 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:25:54 164:017 > f
+15:25:54 164:018 > fl
+15:25:54 164:019 > fle
+15:25:54 164:020 > flex
+15:25:55 164:021 > flex-
+15:25:55 164:022 > flex-e
+15:25:55 164:023 > flex-en
+15:25:55 164:024 > flex-end
+15:25:56 164:025 > flex-end:
+15:25:57 164:025 > flex-end:;
+15:26:04 164:025 > flex-end:;:
+15:26:04 164:017 > space-between;
+  max-width: 35rem;
+
+15:26:11 165:002 > j
+15:26:11 165:004 > jus
+15:26:11 165:003 > ju
+15:26:11 165:005 > just
+15:26:11 165:006 > justi
+15:26:11 165:002 > justify-content: ;
+15:26:13 165:019 > f
+15:26:13 165:020 > fl
+15:26:13 165:021 > fle
+15:26:13 165:022 > flex
+15:26:14 165:023 > flex-
+15:26:14 165:024 > flex-e
+15:26:14 165:019 > flex-end
+
+15:26:28 164:000 > ;
+15:26:28 164:000 > justify-items: space-between
+15:26:29 165:019 > flex-e
+15:26:30 165:002 > justi
+15:27:01 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+15:28:00 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:28:03 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:28:16 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+15:28:18 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:28:18 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:28:31 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:28:41 155:025 > f
+15:28:41 155:026 > fr
+15:28:47 155:024 > fr (
+15:28:47 155:033 > fr ()
+15:28:48 155:024 > repeat
+15:28:53 155:026 > f
+15:28:53 155:027 > fr
+15:29:16 155:035 > fr)
+15:29:17 155:025 > repeat(
+15:29:18 155:035 > 1
+15:29:18 155:032 > 12
+15:29:23 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+15:29:23 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:29:26 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:29:57 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
