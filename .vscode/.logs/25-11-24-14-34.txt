@@ -614,3 +614,356 @@ root.render(
 15:32:43 328:017 > yell
 15:32:43 328:018 > yello
 15:32:43 328:019 > yellow
+15:34:14 328:000 > background: yellow;
+15:34:19 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:34:23 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:34:24 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:34:25 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:34:33 077:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+15:34:52 077:019 > https://en.wikipedia.org/wiki/Tic-tac-toe
+
+15:34:55 077:060 > "
+15:34:55 077:018 > ""
+15:35:10 077:070 > ""R
+15:35:10 077:071 > ""Re
+15:35:10 077:072 > ""Reg
+15:35:10 077:073 > ""Regl
+15:35:10 077:074 > ""Regla
+15:35:11 077:075 > ""Reglas
+15:35:11 077:077 > ""Reglas d
+15:35:11 077:078 > ""Reglas de
+15:35:11 077:079 > ""Reglas del
+15:35:11 077:081 > ""Reglas del j
+15:35:11 077:082 > ""Reglas del ju
+15:35:11 077:083 > ""Reglas del jue
+15:35:12 077:084 > ""Reglas del jueg
+15:35:12 077:085 > ""Reglas del juego
+15:35:31 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:35:51 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:35:52 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:35:52 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:35:58 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:36:42 000:000 > // ...existing code...
+return
+15:36:42 001:006 > (
+  <div className="game-info">
+    {/* ...existing info (status, moves, etc.)... */}
+
+    <div className="rules-container">
+      <button className="rules" onClick={() => alert('Aquí van las reglas del juego')}>
+        Reglas
+      </button>
+    </div>
+  </div>
+)
+// ...existing code...
+15:36:55 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:37:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+15:37:13 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+15:37:17 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:37:27 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+15:37:37 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:38:01 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+15:38:02 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:38:03 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:38:10 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:38:21 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:39:08 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:39:35 019:006 > <a href="https://en.wikipedia.org/wiki/Tic-tac-toe"><button>Reglas del juego</button></a>
+15:40:33 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:40:48 127:002 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+15:42:03 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:43:34 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:43:38 130:000 > .
+15:43:39 130:001 > .r
+15:43:39 130:002 > .ru
+15:43:39 130:003 > .rul
+15:43:39 130:004 > .rule
+15:43:39 130:005 > .rules
+15:43:40 130:006 > {}
+15:43:40 130:007 > }
+
+15:43:45 131:002 > m
+15:43:45 131:003 > ma
+15:43:45 131:004 > mar
+15:43:46 131:005 > marg
+15:43:46 131:006 > margi
+15:43:46 131:007 > margin
+15:43:47 131:008 > margin_
+15:43:47 131:009 > margin_t
+15:43:47 131:010 > margin_to
+15:43:49 131:008 > margin_to-
+15:43:49 131:009 > margin_to-t
+15:43:50 131:010 > margin_to-to
+15:43:50 131:011 > margin_to-top
+15:43:50 131:002 > margin-top: ;
+15:43:51 131:014 > 1
+15:43:52 131:015 > 1.
+15:43:52 131:016 > 1.5
+15:43:53 131:017 > 1.5r
+15:43:53 131:018 > 1.5re
+15:43:53 131:014 > 1.5rem
+
+15:43:54 132:002 > t
+15:43:54 132:003 > te
+15:43:54 132:004 > tel
+15:43:55 132:004 > telx
+15:43:56 132:002 > text-align: ;
+15:43:57 132:014 > c
+15:43:57 132:015 > ce
+15:43:57 132:014 > center
+15:44:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+15:44:26 019:058 > c
+15:44:26 019:059 > cl
+15:44:26 019:060 > cla
+15:44:26 019:061 > clas
+15:44:26 019:058 > className
+15:44:28 019:067 > =
+15:44:28 019:068 > ""
+15:44:29 019:000 > <a href="https://en.wikipedia.org/wiki/Tic-tac-toe" className="rules"><button>Reglas del juego</button></a>
+15:44:44 019:075 > ,
+15:44:46 019:076 > , t
+15:44:46 019:077 > , ta
+15:44:46 019:078 > , tar
+15:44:46 019:076 > try {
+        
+      } catch (error) {
+        
+      }
+15:44:51 019:077 > a
+15:44:51 019:078 > ar
+15:44:51 019:079 > art
+15:44:52 019:079 > artg
+15:44:52 019:080 > artge
+15:44:53 019:081 > artget
+15:44:54 019:082 > artget=
+15:44:55 019:083 > ""
+15:44:56 019:084 > _
+15:44:56 019:085 > _b
+15:44:56 019:086 > _bl
+15:44:56 019:087 > _bla
+15:44:56 019:088 > _blan
+15:44:57 019:089 > _blank
+15:44:57 019:090 > _blank"
+15:44:59 019:092 > _blank" r
+15:44:59 019:093 > _blank" re
+15:44:59 019:094 > _blank" rel
+15:45:00 019:095 > _blank" rel=
+15:45:00 019:096 > ""
+15:45:01 019:097 > n
+15:45:01 019:098 > no
+15:45:02 019:098 > nor
+15:45:02 019:099 > nore
+15:45:02 019:100 > noref
+15:45:02 019:101 > norefe
+15:45:03 019:098 > norefeo
+15:45:03 019:099 > norefeor
+15:45:03 019:100 > norefeore
+15:45:04 019:101 > norefeoref
+15:45:04 019:102 > norefeorefe
+15:45:04 019:103 > norefeorefer
+15:45:04 019:104 > norefeoreferr
+15:45:04 019:105 > norefeoreferre
+15:45:05 019:106 > norefeoreferrer
+15:45:11 019:108 > norefeoreferrer}
+15:45:17 019:108 > norefeoreferrer}<
+15:45:18 019:108 > norefeoreferrer}<>
+
+15:45:37 022:000 > }
+15:45:40 019:001 > {}
+15:46:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.js
+----------------------------------------
+15:46:12 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:46:15 131:014 > 5
+15:46:30 115:008 > , .rules
+
+15:46:39 117:011 > 3
+15:46:42 117:011 > 0.5
+15:46:47 117:018 > 1
+15:46:50 117:018 > 14
+
+15:47:00 126:002 > t
+15:47:01 126:003 > te
+15:47:03 126:002 > text-align: ;
+15:47:04 126:014 > c
+15:47:04 126:015 > ce
+15:47:04 126:014 > center
+
+15:50:07 193:011 > a
+15:50:07 193:012 > ab
+15:50:07 193:013 > abs
+15:50:07 193:014 > abso
+15:50:08 193:011 > absolute
+15:50:12 193:011 > r
+15:50:12 193:012 > re
+15:50:12 193:011 > relative
+15:50:47 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:51:22 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+15:51:25 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\setupTests.js
+----------------------------------------
+15:51:27 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\index.html
+----------------------------------------
+15:51:32 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\public\manifest.json
+----------------------------------------
+15:51:47 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:52:08 005:004 > {     <a href="https://en.wikipedia.org/wiki/Tic-tac-toe" className="rules" target="_blank" rel="noreferrer">
+        
+      <button>Reglas del juego</button></a>
+}
+15:52:18 005:000 > <button className="square" onClick={onClick}>
+      {value}
+    </button>
+
+15:52:20 005:023 > s
+15:52:22 005:023 > square
+15:52:28 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:52:35 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+15:52:43 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+15:53:04 028:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+15:53:11 028:041 > "
+15:53:11 028:014 > ""
+15:53:18 028:015 > https://en.wikipedia.org/wiki/Tic-tac-toe
+15:53:28 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:53:32 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+15:53:59 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:54:00 019:000 > <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+      <a href="https://en.wikipedia.org/wiki/Tic-tac-toe"><button>Texto_del_boton</button></a>
+15:54:06 022:075 > juego
+15:54:06 022:066 > Reglas
+15:54:06 022:056 > " target="_blank" rel="noreferrer
+15:54:14 019:000 > <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+15:54:34 022:099 > c
+15:54:34 022:100 > cl
+15:54:34 022:101 > cla
+15:54:34 022:102 > clas
+15:54:34 022:103 > class
+15:54:34 022:099 > class name {
+        constructor(parameters) {
+          
+        }
+      }
+15:54:38 022:104 > N
+15:54:38 022:105 > Na
+15:54:38 022:106 > Nam
+15:54:38 022:107 > Name
+15:54:40 022:109 > Name =
+15:54:42 022:111 > Name = r
+15:54:42 022:112 > Name = ru
+15:54:42 022:113 > Name = rul
+15:54:43 022:114 > Name = rule
+15:54:43 022:115 > Name = rules
+15:54:46 022:108 > Name = rules=
+15:54:47 022:109 > ""
+15:54:48 022:110 > r
+15:54:48 022:111 > ru
+15:54:49 022:112 > rul
+15:54:49 022:113 > rule
+15:54:49 022:114 > rules
+15:55:34 024:034 > onClick={() => jumpTo(0)}
+15:56:26 020:000 > <a
+  className="rules"
+  href="https://en.wikipedia.org/wiki/Tic-tac-toe"
+  target="_blank"
+  rel="noreferrer"
+>
+  Reglas del juego
+</a>
+15:56:49 023:008 > className="rules"
+15:57:04 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:57:11 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:57:13 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+
+15:57:22 189:012 > r
+15:57:22 189:013 > re
+15:57:22 189:014 > rel
+15:57:22 189:015 > rela
+15:57:22 189:016 > relat
+15:57:22 189:017 > relati
+15:57:22 189:018 > relativ
+15:57:23 189:019 > relative
+15:57:26 189:012 > relativea
+15:57:26 189:013 > relativeab
+15:57:27 189:014 > relativeabs
+15:57:27 189:015 > relativeabso
+15:57:27 189:016 > relativeabsol
+15:57:27 189:017 > relativeabsolu
+15:57:27 189:018 > relativeabsolut
+15:57:28 189:019 > relativeabsolute
+
+15:57:45 117:013 > 5
+15:57:47 117:014 > 57
+15:57:50 117:013 > 575
+
+15:57:59 126:002 > c
+15:57:59 126:003 > ce
+15:58:07 126:002 > cep
+15:58:08 126:003 > cepo
+15:58:08 126:004 > cepos
+15:58:09 126:005 > ceposi
+15:58:10 126:006 > ceposit
+15:58:10 126:007 > cepositi
+15:58:10 126:008 > cepositio
+15:58:11 126:009 > ceposition
+15:58:11 126:010 > ceposition:
+15:58:13 126:011 > absolute
+15:58:14 126:000 > position:absolute;
+15:58:17 126:011 > r
+15:58:17 126:012 > re
+15:58:18 126:011 > relative
+15:58:36 126:000 > text-align: center;

@@ -26,7 +26,7 @@ const Board = ({ squares, onClick, jumpTo }) => {
       <button className="restart" onClick={() => jumpTo(0)}>
         Restart the game
       </button>
-    </section>
+      </section>
   )
 }
 
