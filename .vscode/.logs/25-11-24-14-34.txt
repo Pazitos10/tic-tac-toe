@@ -582,3 +582,35 @@ root.render(
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+15:31:43 Document switched to: c:\Users\nicol\Desktop\curso\tic-tac-toe\src\index.css
+----------------------------------------
+15:31:43 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+15:32:23 000:000 > /* ...existing code... */
+.title
+15:32:24 001:006 > .shadow {
+  background: var(--dark-blue); /* cambiar aquí el color */
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 10px;
+}
+/* ...existing code... */
+
+15:32:42 328:014 > y
+15:32:43 328:015 > ye
+15:32:43 328:016 > yel
+15:32:43 328:017 > yell
+15:32:43 328:018 > yello
+15:32:43 328:019 > yellow
