@@ -777,3 +777,15 @@
   flex-direction: row-reverse;
 12:49:10 Document switched to: c:\Users\Chris\tic-tac-toe\.vscode\.logs\25-12-01-11-22.txt
 ----------------------------------------
+12:50:42 777:000 > 12:49:10 Document switched to: c:\Users\Chris\tic-tac-toe\.vscode\.logs\25-12-01-11-22.txt
+----------------------------------------
+12:54:43 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+12:56:45 328:014 > rgb(225, 255, 0)
+12:56:52 328:014 > orange
+
+12:56:55 328:014 > y
+12:56:55 328:015 > ye
+12:56:55 328:016 > yel
+12:56:55 328:014 > yellow
+12:57:23 328:019 >  w
