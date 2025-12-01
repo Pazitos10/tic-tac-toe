@@ -98,3 +98,297 @@ npm ERR!     C:\Users\Gemma\AppData\Local\npm-cache\_logs\2025-12-01T10_41_17_93
 12:12:12 329:017 > yell
 12:12:12 329:018 > yello
 12:12:12 329:019 > yellow
+12:13:03 155:000 > grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+ position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: yellow;
+12:14:02 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+12:14:21 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:16:18 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+12:17:00 019:015 > http://ca.wikipedia.org/wiki/Tres_en_ratlla
+
+12:17:01 019:058 > "
+12:17:10 019:068 > "R
+12:17:10 019:069 > "Re
+12:17:10 019:070 > "Reg
+12:17:11 019:071 > "Regl
+12:17:11 019:072 > "Regla
+12:17:11 019:073 > "Reglas
+12:17:12 019:075 > "Reglas d
+12:17:12 019:076 > "Reglas de
+12:17:12 019:077 > "Reglas del
+12:17:12 019:079 > "Reglas del j
+12:17:12 019:080 > "Reglas del ju
+12:17:13 019:081 > "Reglas del jue
+12:17:13 019:082 > "Reglas del jueg
+12:17:13 019:083 > "Reglas del juego
+12:17:30 018:008 > <a href=”http://ca.wikipedia.org/wiki/Tres_en_ratlla"><button>Reglas del juego</button></a>
+12:18:03 018:008 > <a href=”http://ca.wikipedia.org/wiki/Tres_en_ratlla"><button>Reglas del juego</button></a>
+12:18:38 021:012 > </div>
+12:18:40 021:012 > </a>
+12:18:41 020:016 > <button>Reglas del juego</button>
+12:18:41 019:016 > <a href=”http://ca.wikipedia.org/wiki/Tres_en_ratlla">
+12:19:36 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+12:19:49 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+12:19:49 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:20:09 019:014 > <a href=”http://ca.wikipedia.org/wiki/Tres_en_ratlla">
+
+12:20:14 020:022 > <
+12:20:16 020:023 > </
+12:20:18 020:024 > </a
+12:20:19 020:025 > </a>
+
+12:20:28 019:022 > "
+12:20:31 019:022 > "”
+12:20:33 020:000 > </a>
+12:20:33 019:006 > <a href=”http://ca.wikipedia.org/wiki/Tres_en_ratlla">
+12:20:36 019:014 > "
+12:21:25 021:010 > </div>
+12:21:49 018:000 > <a href="http://ca.wikipedia.org/wiki/Tres_en_ratlla">
+          <button>Reglas del juego</button>
+        </a>
+12:21:51 018:000 > </div>
+12:21:59 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+12:22:57 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+12:23:01 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+12:23:06 020:016 > c
+12:23:06 020:017 > cl
+12:23:08 020:018 > cla
+12:23:08 020:019 > clas
+12:23:09 020:020 > class
+12:23:10 020:016 > class name {
+          constructor(parameters) {
+            
+          }
+        }
+12:23:12 020:016 > class
+12:23:13 020:021 > =
+12:23:13 020:022 > ""
+12:23:14 020:023 > "
+12:23:15 020:023 > "r
+12:23:15 020:024 > "re
+12:23:17 020:024 > "reu
+12:23:17 020:025 > "reul
+12:23:17 020:026 > "reule
+12:23:18 020:027 > "reules
+12:23:50 021:010 > </div>
+12:24:00 018:000 > </div>
+12:24:04 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+12:24:14 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:24:16 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+12:24:17 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+12:25:00 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+12:25:04 019:060 > r
+12:25:04 019:061 > ru
+12:25:05 019:060 > ruc
+12:25:05 019:061 > rucl
+12:25:05 019:062 > rucla
+12:25:06 019:060 > class
+12:25:08 019:065 > =
+12:25:08 019:066 > ""
+12:25:08 019:067 > "
+12:25:09 019:067 > "r
+12:25:09 019:068 > "ri
+12:25:10 019:068 > "riu
+12:25:10 019:069 > "riul
+12:25:11 019:070 > "riule
+12:25:11 019:071 > "riules
+12:25:12 019:072 > "riulesc
+12:25:12 019:073 > "riulesco
+12:25:12 019:074 > "riulescon
+12:25:12 019:075 > "riulescont
+12:25:13 019:076 > "riulesconta
+12:25:13 019:077 > "riulescontai
+12:25:13 019:078 > "riulescontain
+12:25:13 019:079 > "riulescontaine
+12:25:13 019:080 > "riulescontainer
+12:25:16 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+12:25:18 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:25:20 019:072 > "riulescontainer-
