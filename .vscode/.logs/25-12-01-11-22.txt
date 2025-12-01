@@ -789,3 +789,420 @@
 12:56:55 328:016 > yel
 12:56:55 328:014 > yellow
 12:57:23 328:019 >  w
+12:58:18 328:000 > background: yellow;
+12:58:25 328:000 > background: yellow;
+12:59:28 186:002 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+13:01:33 163:011 > g
+13:01:33 163:012 > gr
+13:01:34 163:013 > gri
+13:01:34 163:014 > grid
+
+13:01:39 164:002 > g
+13:01:39 164:003 > gr
+13:01:45 164:002 > grid-template-areas: ;
+13:01:47 164:023 > )
+13:01:48 164:023 > ()
+13:02:00 164:021 > : ()
+13:02:01 164:023 > )
+13:02:18 164:002 > gr
+13:02:22 163:011 > flex
+
+13:02:25 163:011 > g
+13:02:25 163:012 > gr
+13:02:25 163:013 > gri
+13:02:25 163:014 > grid
+13:02:33 163:011 > flex
+13:03:53 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+13:04:05 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+13:04:11 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:04:26 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:04:42 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:05:08 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:05:14 020:004 > </section>
+      <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+    </section>
+13:05:36 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:05:41 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:05:42 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:05:49 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:06:14 019:006 > </section>
+      <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+    </section>
+13:06:25 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:06:35 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+13:06:53 019:025 > i
+13:06:53 019:026 > in
+13:06:53 019:027 > inf
+13:06:53 019:028 > info
+13:07:00 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:07:02 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:07:05 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+13:07:07 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+
+13:07:11 025:028 > r
+13:07:15 025:026 > ru
+13:07:15 025:027 > rul
+13:07:16 025:028 > rule
+13:07:16 025:029 > rules
+
+13:07:33 026:010 > g
+13:07:33 026:011 > gl
+13:07:33 026:012 > gla
+13:07:33 026:013 > glas
+13:07:33 026:015 > glas d
+13:07:33 026:016 > glas de
+13:07:34 026:017 > glas del
+13:07:34 026:019 > glas del j
+13:07:34 026:020 > glas del ju
+13:07:34 026:021 > glas del jue
+13:07:34 026:022 > glas del jueg
+13:07:34 026:023 > glas del juego
+13:07:53 026:010 > start the game
+13:07:56 025:026 > estart
+
+13:07:57 025:028 > r
+13:08:06 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+13:08:07 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+13:08:10 019:025 > r
+13:08:10 019:026 > ru
+13:08:11 019:027 > rul
+13:08:11 019:028 > rule
+13:08:11 019:029 > rules
+
+13:08:14 020:010 > g
+13:08:14 020:011 > gl
+13:08:14 020:012 > gla
+13:08:14 020:013 > glas
+13:08:15 020:015 > glas d
+13:08:15 020:016 > glas de
+13:08:15 020:017 > glas del
+13:08:16 020:019 > glas del j
+13:08:16 020:020 > glas del ju
+13:08:16 020:021 > glas del jue
+13:08:16 020:022 > glas del jueg
+13:08:16 020:023 > glas del juego
+13:08:40 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+13:08:57 023:006 > </a>
+13:09:36 Document switched to: c:\Users\Chris\tic-tac-toe\README.md
+----------------------------------------
+13:10:31 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:10:37 019:014 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+13:10:39 019:014 > ”http://una_url_valida_aqui”
+13:10:44 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+13:11:17 020:015 > >
+13:13:08 020:000 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”>
+        <button>
+          Reglas del juego
+        </button>
+      </a>
+13:13:22 019:000 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”>
+        <button>
+          Reglas del juego
+        </button>
+      </a>
+
+13:14:03 025:003 > A
+
+13:14:53 019:014 > "
+13:14:56 019:063 > ""
+13:16:28 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:16:38 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:16:40 020:016 > className="restart"
+
+13:16:47 021:022 > u
+13:16:47 021:023 > ul
+13:16:47 021:024 > ule
+13:16:47 021:025 > ules
+13:17:14 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:17:17 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:17:19 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:17:21 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:17:24 020:016 > className="rules"
+13:17:53 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+13:18:38 190:002 > d
+13:18:38 190:003 > di
+13:18:38 190:004 > dis
+13:18:38 190:005 > disp
+13:18:39 190:006 > displ
+13:18:39 190:002 > display: ;
+13:18:42 190:011 > f
+13:18:42 190:012 > fl
+13:18:42 190:013 > fle
+13:18:42 190:014 > flex
+
+13:19:00 191:002 > f
+13:19:00 191:003 > fl
+13:19:00 191:004 > fle
+13:19:01 191:005 > flex
+13:19:02 191:002 > flex-direction: ;
+13:19:03 191:018 > c
+13:19:03 191:019 > co
+13:19:03 191:020 > col
+13:19:03 191:021 > colo
+13:19:04 191:021 > colou
+13:19:04 191:022 > coloum
+13:19:04 191:023 > coloumn
+13:19:16 191:021 > coloumno
+13:19:16 191:002 > flex
+13:19:17 190:002 > displ
+13:19:17 190:002 > position: relative;
+
+13:19:30 186:002 > d
+13:19:30 186:003 > di
+13:19:30 186:004 > dis
+13:19:30 186:002 > display: ;
+13:19:31 186:011 > f
+13:19:31 186:012 > fl
+13:19:31 186:013 > fle
+13:19:32 186:014 > flex
+
+13:19:45 187:002 > f
+13:19:45 187:003 > fl
+13:19:45 187:004 > fle
+13:19:45 187:005 > flex
+13:19:46 187:002 > flex-direction: ;
+13:19:47 187:018 > c
+13:19:47 187:019 > co
+13:19:47 187:020 > col
+13:19:47 187:018 > column
+
+13:20:03 188:002 > a
+13:20:03 188:003 > al
+13:20:04 188:004 > ali
+13:20:04 188:005 > alig
+13:20:04 188:006 > align
+13:20:04 188:002 > align-items: ;
+13:20:05 188:015 > c
+13:20:05 188:016 > ce
+13:20:05 188:017 > cen
+13:20:06 188:018 > cent
+13:20:06 188:019 > cente
+13:20:06 188:020 > center
+
+13:20:17 193:002 > a
+13:20:17 193:003 > al
+13:20:18 193:004 > ali
+13:20:18 193:005 > alig
+13:20:18 193:006 > align
+13:20:20 193:006 > alignn
+13:20:21 188:002 > align
+
+13:20:32 188:002 > a
+13:20:32 188:003 > al
+13:20:32 188:004 > ali
+13:20:33 188:002 > align-items: ;
+13:20:36 188:015 > center
+13:21:05 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+13:21:11 020:034 > t
+13:21:11 020:035 > ta
+13:21:11 020:036 > tat
+13:21:11 020:036 > tatr
+13:21:12 020:037 > tatrg
+13:21:12 020:038 > tatrge
+13:21:12 020:039 > tatrger
+13:21:13 020:039 > tatrgert
+13:21:14 020:040 > tatrgert=
+13:21:15 020:041 > ""
+13:21:16 020:042 > _
+13:21:17 020:043 > _b
+13:21:17 020:044 > _bl
+13:21:17 020:045 > _bla
+13:21:17 020:046 > _blan
+13:21:17 020:047 > _blanc
+13:21:17 020:048 > _blanck
+13:21:18 020:049 > _blanck¡
+13:21:18 020:050 > _blanck¡¡
+13:21:19 020:047 > _blanck¡¡k
+13:21:52 020:050 > _blanck¡¡k r
+13:21:52 020:051 > _blanck¡¡k re
+13:21:54 020:052 > _blanck¡¡k rel
+13:21:54 020:053 > _blanck¡¡k rel=
+13:21:56 020:054 > ""
+13:21:56 020:055 > n
+13:21:56 020:056 > no
+13:21:56 020:057 > noo
+13:21:57 020:058 > noop
+13:21:57 020:059 > noope
+13:21:57 020:060 > noopen
+13:21:57 020:061 > noopene
+13:21:57 020:062 > noopener
+13:22:01 020:064 > noopener n
+13:22:01 020:065 > noopener no
+13:22:01 020:066 > noopener nor
+13:22:01 020:067 > noopener nore
+13:22:02 020:068 > noopener noref
+13:22:02 020:069 > noopener norefe
+13:22:02 020:070 > noopener norefer
+13:22:02 020:071 > noopener noreferr
+13:22:02 020:072 > noopener noreferre
+13:22:02 020:073 > noopener noreferrer
+13:23:10 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+13:23:11 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+13:23:12 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+13:23:32 188:002 > ali
+13:23:32 187:018 > col
+13:23:32 187:002 > flex
+13:23:33 187:000 > position: absolute;
+13:23:34 186:002 > dis
+
+13:23:51 338:011 > g
+13:23:51 338:012 > gr
+13:23:51 338:013 > gri
+13:23:51 338:014 > grid
+
+13:23:55 339:002 > g
+13:23:56 339:003 > gr
+13:23:56 339:004 > gri
+13:23:56 339:005 > grid
+13:24:09 339:005 > gridd
+13:24:18 339:000 > grid
+13:24:19 339:005 > d-direction: column;
+13:24:20 339:002 > flex
+
+13:24:39 346:014 > -
+13:24:46 346:014 > --
+13:24:47 346:015 > --8
+13:24:57 346:014 > --8-
+13:24:58 346:015 > --8-3
+13:24:58 346:014 > --8-3-
+13:24:59 338:011 > flex
+13:25:23 346:014 > 5
+
+13:25:30 348:009 > 0
+
+13:25:35 346:014 > 3
+13:25:36 347:002 > /*
+13:25:44 348:013 > */
+
+13:26:23 168:002 > m
+13:26:23 168:003 > me
+13:26:23 168:004 > mer
+13:26:24 168:005 > merg
+13:26:24 168:006 > mergi
+13:26:24 168:007 > mergin
+13:26:25 168:003 > mergina
+13:26:26 168:004 > merginae
+13:26:26 168:004 > merginaer
+13:26:26 168:005 > merginaerg
+13:26:27 168:006 > merginaergi
+13:26:27 168:007 > merginaergin
+13:26:28 168:002 > margin-bottom: ;
+13:26:33 168:017 > 1
+13:26:33 168:018 > 10
+13:26:34 168:019 > 10p
+13:26:34 168:020 > 10px
+13:28:02 168:017 > 10px2
+13:28:09 168:017 > 10px23
+13:28:13 168:017 > 10px235
+13:28:22 168:017 > 10px2354
+
+13:29:18 191:002 > d
+13:29:19 191:003 > di
+13:29:19 191:004 > dis
+13:29:19 191:005 > disp
+13:29:19 191:006 > displ
+13:29:19 191:007 > displa
+13:29:19 191:008 > display
+13:29:21 191:009 > display =
+13:29:21 191:011 > display = f
+13:29:21 191:012 > display = fe
+13:29:23 191:009 > display = fe:
+13:29:23 191:011 > display = fe: f
+13:29:23 191:012 > display = fe: fl
+13:29:23 191:013 > display = fe: fle
+13:29:24 191:014 > display = fe: flex
+13:29:24 191:015 > display = fe: flex;
+
+13:29:28 192:002 > f
+13:29:28 192:003 > fl
+13:29:28 192:004 > fle
+13:29:28 192:005 > flex
+13:29:29 192:006 > flex_
+13:29:30 192:006 > flex_-
+13:29:30 192:007 > flex_-d
+13:29:31 192:008 > flex_-do
+13:29:31 192:009 > flex_-dor
+13:29:31 192:010 > flex_-dore
+13:29:33 192:008 > flex_-dore i
+13:29:33 192:009 > flex_-dore ie
+13:29:33 192:010 > flex_-dore ier
+13:29:34 192:009 > flex_-dore ierr
+13:29:34 192:010 > flex_-dore ierre
+13:29:34 192:002 > flex-direction: ;
+13:29:35 192:018 > c
+13:29:35 192:019 > co
+13:29:35 192:020 > col
+13:29:35 192:021 > colu
+13:29:35 192:022 > colum
+13:29:35 192:023 > column
+
+13:29:41 193:002 > a
+13:29:41 193:003 > al
+13:29:41 193:004 > ali
+13:29:41 193:005 > alig
+13:29:41 193:006 > align
+13:29:42 193:002 > align-items: ;
+13:29:43 193:015 > c
+13:29:43 193:016 > ce
+13:29:43 193:017 > cen
+13:29:43 193:018 > cent
+13:29:43 193:019 > cente
+13:29:43 193:020 > center
+
+13:30:09 191:002 > p
+13:30:10 191:003 > pi
+13:30:10 191:004 > pio
+13:30:10 191:005 > pios
+13:30:10 191:006 > piosi
+13:30:11 191:003 > piosio
+13:30:11 191:004 > piosios
+13:30:11 191:005 > piosiosi
+13:30:11 191:006 > piosiosit
+13:30:11 191:007 > piosiositi
+13:30:12 191:008 > piosiositio
+13:30:12 191:009 > piosiosition
+13:30:12 191:010 > piosiosition:
+13:30:13 191:012 > piosiosition: r
+13:30:13 191:013 > piosiosition: re
+13:30:13 191:014 > piosiosition: rel
+13:30:13 191:012 > relative
+13:30:14 191:020 > ;
