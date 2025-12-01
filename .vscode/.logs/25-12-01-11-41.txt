@@ -407,3 +407,4 @@ export default GameInfo
 12:31:18 001:055 > nara
 12:31:18 001:056 > naran
 12:31:19 001:041 > astronauta-2-naranja.webp
+12:32:32 001:000 > import Player2 from '../../assets/images/astronauta-2-naranja.webp'
