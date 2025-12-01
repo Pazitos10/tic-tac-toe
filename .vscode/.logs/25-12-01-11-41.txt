@@ -392,3 +392,18 @@ npm ERR!     C:\Users\Gemma\AppData\Local\npm-cache\_logs\2025-12-01T10_41_17_93
 12:25:18 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
 ----------------------------------------
 12:25:20 019:072 > "riulescontainer-
+12:28:35 018:012 > <a href="http://ca.wikipedia.org/wiki/Tres_en_ratlla" class="rules-container">
+        <button class="rules">Reglas del juego</button>
+      </a>
+    </section>
+  )
+}
+
+export default GameInfo
+
+12:31:18 001:052 > n
+12:31:18 001:053 > na
+12:31:18 001:054 > nar
+12:31:18 001:055 > nara
+12:31:18 001:056 > naran
+12:31:19 001:041 > astronauta-2-naranja.webp
