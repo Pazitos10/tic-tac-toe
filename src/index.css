@@ -152,8 +152,8 @@ h1 {
 }
 
 .game {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  display: flex;
+  flex-direction: row-reverse;
   max-width: 1200px;
   width: 100%;
   align-items: center;

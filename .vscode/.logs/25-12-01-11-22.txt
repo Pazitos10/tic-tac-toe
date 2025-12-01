@@ -1,0 +1,779 @@
+25-12-01 11:22 Session started
+----------------------------------------
+11:33:13 Document switched to: c:\Users\Chris\tic-tac-toe\public\robots.txt
+----------------------------------------
+11:33:16 Document switched to: c:\Users\Chris\tic-tac-toe\public\manifest.json
+----------------------------------------
+11:33:35 Document switched to: c:\Users\Chris\tic-tac-toe\public\manifest.json
+----------------------------------------
+11:33:36 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+11:34:01 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+11:34:02 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+11:34:07 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:34:33 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+11:35:48 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+11:36:08 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+11:36:13 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+11:36:15 Document switched to: c:\Users\Chris\tic-tac-toe\public\manifest.json
+----------------------------------------
+11:36:20 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+11:36:23 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+11:37:54 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:38:12 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+11:38:13 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+11:38:16 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:38:17 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+11:38:22 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+11:38:32 Document switched to: c:\Users\Chris\tic-tac-toe\package-lock.json
+----------------------------------------
+11:38:43 Document switched to: c:\Users\Chris\tic-tac-toe\package.json
+----------------------------------------
+11:38:47 Document switched to: c:\Users\Chris\tic-tac-toe\package-lock.json
+----------------------------------------
+11:38:48 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:38:51 Document switched to: c:\Users\Chris\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+11:38:54 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+11:40:24 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+11:40:28 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+11:40:32 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+11:40:43 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+11:41:01 Document switched to: c:\Users\Chris\tic-tac-toe\.vscode\settings.json
+----------------------------------------
+11:41:08 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+11:43:59 172:016 > 1
+11:44:01 172:016 > 12
+11:44:20 172:016 > 121
+11:44:33 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+11:44:35 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:44:36 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+11:44:42 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+11:44:42 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+11:44:47 172:016 > 20
+
+11:45:02 165:013 > 3
+11:45:21 165:013 > 35
+
+11:50:29 111:024 > -
+11:50:29 111:025 > -r
+11:50:29 111:026 > -re
+11:50:29 111:027 > -rev
+11:50:30 111:028 > -reve
+11:50:30 111:029 > -rever
+11:50:30 111:018 > column-reverse
+11:50:46 111:018 > column-rever
+11:51:27 111:024 > -
+11:51:27 111:018 > column-reverse
+11:52:06 111:018 > column-
+
+11:53:21 097:018 > r
+11:53:21 097:019 > ro
+11:53:21 097:020 > row
+11:53:23 097:018 > row-reverse
+11:53:30 097:018 > row
+11:53:36 097:018 > column
+
+11:53:44 098:015 > n
+11:53:45 098:016 > no
+11:53:45 098:017 > nor
+11:53:45 098:018 > norm
+11:53:45 098:015 > normal
+11:53:48 098:015 > norm
+11:53:49 098:015 > center
+
+11:54:01 099:012 > 5
+
+11:54:30 111:018 > r
+11:54:30 111:019 > ro
+11:54:30 111:020 > row
+11:54:36 111:018 > column
+11:54:40 111:018 > .
+11:54:41 111:018 > ..
+11:54:41 111:018 > column
+11:54:43 111:024 > -
+11:54:44 111:018 > column-reverse
+11:54:48 111:018 > column-
+11:55:10 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+11:55:16 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+11:55:25 139:010 > 4
+11:55:29 139:010 > 48
+
+11:55:34 144:009 > 4
+11:55:37 144:009 > 48
+
+11:55:44 155:032 > 4
+11:55:50 155:032 > 42
+
+11:56:11 159:019 > l
+11:56:12 159:020 > le
+11:56:12 159:021 > lef
+11:56:12 159:022 > left
+
+11:56:17 164:023 > r
+11:56:17 164:024 > ri
+11:56:17 164:025 > rig
+11:56:17 164:026 > righ
+11:56:18 164:027 > right
+11:56:20 164:017 > rightr
+11:56:20 164:018 > rightri
+11:56:21 164:017 > right
+11:56:24 164:017 > ri
+11:56:24 164:017 > space-right
+11:56:25 164:023 > between
+11:56:26 159:019 > space-between
+
+11:56:31 158:015 > l
+11:56:31 158:016 > le
+11:56:31 158:017 > lef
+11:56:33 158:015 > lefl
+11:56:33 158:016 > lefle
+11:56:35 158:015 > le
+11:56:36 158:016 > e
+11:56:37 158:015 > lef
+11:56:37 158:015 > center
+11:57:08 162:000 > .game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+11:57:19 188:000 > .game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+11:57:50 194:015 > 5
+11:57:55 194:015 > 52
+11:57:56 194:016 > 520
+11:57:59 194:015 > 5205
+
+11:58:23 171:010 > 5
+11:58:23 171:011 > 50
+11:58:29 171:010 > 22
+
+11:58:34 172:016 > 5
+11:58:34 172:017 > 50
+11:58:37 172:018 > 500
+11:58:38 172:019 > 5000
+11:58:41 172:016 > 20
+11:59:02 167:010 > 22rem
+
+11:59:08 167:012 > 0
+11:59:15 167:010 > auto
+
+11:59:37 166:009 > 5
+11:59:41 166:009 > 53
+11:59:45 166:009 > 532
+11:59:47 166:009 > 5323
+11:59:48 166:009 > 53235
+11:59:49 166:009 > 10
+
+12:00:08 155:035 > 2
+12:00:13 155:035 > 26
+12:00:19 155:035 > 262
+12:00:19 155:035 > 2621
+
+12:00:21 194:015 > 3
+
+12:00:29 155:032 > 9
+12:00:35 155:032 > 98
+12:00:40 155:032 > 986
+12:00:45 155:032 > 9862
+12:00:48 155:032 > 98626
+12:00:48 155:032 > 986268
+12:00:48 155:032 > 9862689
+12:00:48 155:032 > 98626892
+
+12:00:59 157:009 > 3
+12:00:59 157:010 > 30
+12:01:12 157:010 > 300
+12:01:13 157:009 > 10
+12:01:21 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+12:01:32 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:01:41 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+12:01:46 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+12:01:49 Document switched to: c:\Users\Chris\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+12:02:00 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+12:02:04 Document switched to: c:\Users\Chris\tic-tac-toe\public\manifest.json
+----------------------------------------
+12:02:07 Document switched to: c:\Users\Chris\tic-tac-toe\public\robots.txt
+----------------------------------------
+12:03:04 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+12:03:58 155:032 > -
+12:04:10 155:032 > -2
+12:04:11 155:032 > -21
+12:05:26 155:032 > -211
+12:05:28 155:032 > -2112
+
+12:05:38 159:019 > l
+12:05:39 159:020 > le
+12:05:39 159:021 > lef
+12:05:39 159:022 > left
+
+12:05:43 164:017 > r
+12:05:43 164:018 > ri
+12:05:43 164:019 > rig
+12:05:43 164:020 > rigt
+12:05:43 164:021 > rigth
+12:05:45 164:017 > right
+12:05:54 164:017 > rigth
+12:05:54 164:017 > space-between
+12:05:55 159:019 > space-between
+12:06:18 156:013 > 35rem
+12:06:19 156:013 > 1200px
+12:06:21 156:019 > 35rem
+12:06:26 165:013 > 1200px
+12:06:35 165:013 > 35rem
+12:06:35 156:013 > 1200px
+
+12:06:45 163:011 > G
+12:06:49 163:011 > G G
+12:06:50 163:011 > flex
+12:06:52 163:011 > g
+12:06:53 163:012 > gr
+12:06:53 163:013 > gri
+12:06:53 163:014 > grid
+12:06:54 163:011 > flex
+12:07:05 163:002 > display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+12:07:14 154:000 > display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+12:07:22 154:000 > display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+12:07:23 169:000 > display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+
+12:07:33 155:032 > 4
+12:07:39 155:032 > 42
+
+12:08:39 179:012 > l
+12:08:39 179:013 > le
+12:08:40 179:014 > lef
+12:08:40 179:015 > left
+
+12:08:59 205:012 > r
+12:08:59 205:013 > ri
+12:08:59 205:014 > rig
+12:08:59 205:015 > righ
+12:08:59 205:016 > right
+12:09:07 205:012 > absolute
+12:09:07 179:012 > relative
+
+12:09:12 155:032 > 1
+12:09:13 155:032 > 12
+12:09:13 155:032 > 122
+12:09:13 155:032 > 122-
+12:10:17 Document switched to: c:\Users\Chris\tic-tac-toe\README.md
+----------------------------------------
+12:10:41 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+12:11:08 156:013 > 6
+12:11:08 156:014 > 60
+12:11:08 156:015 > 600
+12:11:14 156:013 > 1200
+
+12:11:18 158:015 > l
+12:11:18 158:016 > le
+12:11:18 158:017 > lef
+12:11:18 158:018 > left
+
+12:11:27 159:019 > l
+12:11:27 159:020 > le
+12:11:27 159:021 > lef
+12:11:27 159:022 > left
+
+12:11:33 164:023 > r
+12:11:34 164:024 > ri
+12:11:34 164:025 > rig
+12:11:34 164:026 > rigj
+12:11:34 164:027 > rigjt
+12:11:35 164:026 > rigjth
+12:11:35 164:027 > rigjtht
+12:11:55 164:017 > space-
+12:11:56 164:026 > jt
+12:11:56 164:023 > between
+12:11:58 159:019 > space-between
+12:11:58 158:015 > center
+
+12:13:07 179:012 > l
+12:13:07 179:013 > le
+12:13:07 179:014 > lef
+12:13:07 179:015 > left
+
+12:13:26 177:013 > 2
+12:13:27 177:014 > 20
+12:13:33 177:014 > 200
+12:13:38 177:014 > 2000
+12:13:38 177:015 > 20000
+12:13:38 177:016 > 200000
+12:13:38 177:017 > 2000000
+12:13:41 177:014 > 20000000
+12:13:41 177:014 > 200000000
+12:13:42 177:013 > 35
+12:13:42 179:012 > relative
+
+12:13:49 181:013 > 0
+
+12:13:53 179:012 > l
+12:13:53 179:013 > le
+12:13:54 179:014 > lef
+12:13:54 179:015 > left
+12:13:56 179:012 > relative
+12:13:57 181:013 > 20
+
+12:14:03 155:032 > 1
+12:14:22 155:032 > 12
+12:15:57 155:032 > 12-
+12:16:26 155:035 > 12--
+
+12:16:47 194:015 > 2
+12:16:47 194:016 > 23
+12:16:51 194:015 > 233
+
+12:16:59 171:010 > 5
+12:17:00 171:011 > 50
+12:17:03 171:010 > 22
+
+12:17:08 172:017 > 0
+
+12:17:14 165:013 > 5
+12:17:14 165:014 > 50
+12:17:18 165:013 > 501
+12:17:19 165:014 > 5010
+12:17:19 165:015 > 50100
+12:17:22 165:013 > 50
+12:17:24 165:013 > 35
+12:19:00 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+12:19:43 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+12:19:45 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+12:19:46 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+12:19:47 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+12:19:48 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+12:19:52 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+12:19:54 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+12:20:07 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+12:20:42 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+12:20:54 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+12:20:55 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+12:21:08 Document switched to: c:\Users\Chris\tic-tac-toe\.gitignore
+----------------------------------------
+12:21:11 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+12:21:11 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+12:21:43 156:002 > direction: rtl;
+
+12:23:37 163:002 > o
+12:23:37 163:003 > or
+12:23:37 163:004 > ord
+12:23:37 163:005 > orde
+12:23:37 163:006 > order
+12:23:38 163:007 > order:
+12:23:39 163:009 > order: 1
+12:23:40 163:010 > order: 1;
+
+12:23:43 178:002 > o
+12:23:44 178:003 > or
+12:23:44 178:004 > ord
+12:23:44 178:005 > orde
+12:23:44 178:006 > order
+12:23:45 178:007 > order:
+12:23:46 178:009 > order: 2
+12:23:47 178:010 > order: 2;
+
+12:23:58 155:032 > -
+12:24:57 162:000 > .friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+12:25:08 179:000 > .friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+12:25:14 162:000 > .friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+12:25:24 155:032 > -
+12:25:30 155:032 > -1
+12:25:31 155:032 > -12
+12:25:34 155:016 > -12r
+12:25:35 155:017 > -12ro
+12:25:35 155:018 > -12row
+12:25:35 155:019 > -12rows
+12:25:39 155:016 > columns
+12:27:24 177:002 > order: 1;
+
+12:27:28 163:002 > o
+12:27:28 163:003 > or
+12:27:28 163:004 > ord
+12:27:29 163:005 > orde
+12:27:29 163:006 > order
+12:27:30 163:007 > order:
+12:27:30 163:009 > order: 2
+12:27:31 163:010 > order: 2;
+12:27:37 163:008 > order: 2;2
+12:27:39 163:009 > order: 2;2 2
+12:27:40 163:010 > order: 2;2 2;
+12:27:43 172:002 > order: 1;
+
+12:27:46 172:009 > 2
+12:27:51 154:002 > order: 1;
+12:28:12 341:002 > order: 1;
+12:28:17 172:009 > 1
+
+12:28:22 163:008 > 2
+
+12:28:35 112:007 > 2
+12:28:40 112:007 > 24
+12:28:44 112:007 > 241
+12:28:48 112:007 > 2414
+12:28:49 112:007 > 24142
+12:28:49 112:007 > 241421
+
+12:29:21 095:002 > o
+12:29:21 095:003 > or
+12:29:22 095:004 > ord
+12:29:22 095:005 > orde
+12:29:22 095:006 > order
+12:29:23 095:007 > order:
+12:29:23 095:009 > order: 1
+12:29:25 095:010 > order: 1;
+
+12:29:30 164:002 > o
+12:29:30 164:003 > or
+12:29:30 164:004 > ord
+12:29:30 164:005 > orde
+12:29:30 164:006 > order
+12:29:31 164:007 > order:
+12:29:31 164:009 > order: 2
+12:29:32 164:010 > order: 2;
+
+12:30:18 098:024 > -
+12:30:18 098:025 > -r
+12:30:18 098:026 > -re
+12:30:19 098:027 > -rev
+12:30:19 098:028 > -reve
+12:30:19 098:029 > -rever
+12:30:19 098:030 > -revers
+12:30:19 098:031 > -reverse
+
+12:30:30 095:002 > o
+12:30:30 095:003 > or
+12:30:31 095:004 > ord
+12:30:31 095:005 > orde
+12:30:31 095:006 > order
+12:30:32 095:007 > order:
+12:30:32 095:009 > order: 1
+12:30:33 095:010 > order: 1;
+
+12:30:40 163:000 > 0
+
+12:30:43 164:002 > o
+12:30:43 164:003 > or
+12:30:43 164:004 > ord
+12:30:44 164:005 > orde
+12:30:44 164:006 > order
+12:30:44 164:007 > order:
+12:30:45 164:009 > order: 2
+12:30:45 164:010 > order: 2;
+
+12:32:07 095:002 > g
+12:32:07 095:003 > gr
+12:32:07 095:004 > gri
+12:32:07 095:005 > grid
+12:32:09 095:002 > grid-column
+
+12:32:28 164:002 > g
+12:32:28 164:003 > gr
+12:32:29 164:004 > gri
+12:32:29 164:005 > grid
+12:32:30 164:002 > grid-column
+12:33:08 095:000 > display: flex;
+12:33:09 095:000 > position: relative;
+12:33:09 095:000 > grid-column: 1;
+12:33:09 164:002 > grid
+12:33:10 164:002 > order
+12:33:10 095:002 > grid
+12:33:11 095:002 > order
+
+12:33:52 112:002 > o
+12:33:52 112:003 > or
+12:33:52 112:004 > ord
+12:33:52 112:005 > orde
+12:33:52 112:006 > order
+12:33:53 112:007 > order:
+12:33:53 112:009 > order: 1
+12:33:54 112:010 > order: 1;
+
+12:34:14 110:002 > g
+12:34:14 110:003 > gr
+12:34:14 110:004 > gri
+12:34:14 110:005 > grid
+12:34:15 110:002 > grid-column: ;
+12:34:17 110:015 > 1
+
+12:34:26 164:002 > g
+12:34:26 164:003 > gr
+12:34:26 164:004 > gri
+12:34:26 164:005 > grid
+12:34:30 164:002 > grid-column: ;
+12:34:31 164:015 > 2
+12:34:37 164:002 > grid
+12:34:48 164:002 > o
+12:34:49 164:003 > or
+12:34:49 164:004 > ord
+12:34:49 164:005 > orde
+12:34:49 164:006 > order
+12:34:50 164:007 > order:
+12:34:50 164:008 > order:2
+12:34:51 164:009 > order:2;
+12:35:05 164:011 > order:2;g
+12:35:06 164:012 > order:2;gr
+12:35:06 164:013 > order:2;gro
+12:35:06 164:014 > order:2;grod
+12:35:08 164:013 > order:2;grodi
+12:35:08 164:014 > order:2;grodid
+
+12:35:12 165:002 > g
+12:35:12 165:003 > gr
+12:35:12 165:004 > gri
+12:35:12 165:005 > grid
+12:35:13 165:002 > grid-column: ;
+12:35:14 165:015 > 2
+12:35:19 165:002 > grid
+12:35:21 164:013 > od
+12:35:21 164:011 > flex
+12:35:24 110:002 > grid
+
+12:35:26 110:006 > -
+12:35:26 110:007 > -c
+12:35:26 110:008 > -co
+12:35:26 110:009 > -col
+12:35:27 110:002 > grid-column: ;
+12:35:27 110:015 > 1
+
+12:35:32 172:002 > g
+12:35:32 172:003 > gr
+12:35:32 172:004 > gri
+12:35:32 172:005 > grid
+12:35:34 172:002 > grid-column: ;
+12:35:35 172:015 > 2
+12:35:41 172:002 > grid
+12:35:43 110:002 > grid-col
+12:36:03 162:000 > .game-board {
+  grid-column: 1;
+}
+
+.friends {
+  grid-column: 2;
+}
+
+12:37:13 163:002 > g
+12:37:13 163:003 > gr
+12:37:13 163:004 > gri
+12:37:14 163:005 > grid
+12:37:17 163:002 > grid-column: ;
+12:37:18 163:015 > 2
+12:37:24 163:002 > grid
+
+12:37:28 170:000 > <
+
+12:37:33 175:000 > .
+12:37:33 175:001 > .f
+12:37:33 175:002 > .fr
+12:37:34 175:000 > .friends
+12:37:35 175:008 > {}
+
+12:37:36 176:002 > f
+12:37:36 176:003 > fe
+12:37:38 176:002 > feg
+12:37:38 176:003 > fegr
+12:37:38 176:004 > fegri
+12:37:38 176:005 > fegrid
+12:37:39 176:006 > fegrid-
+12:37:40 176:007 > fegrid-c
+12:37:40 176:002 > grid-column: ;
+12:37:41 176:015 > 1
+12:37:42 176:015 > 12
+
+12:37:53 110:002 > g
+12:37:53 110:003 > gr
+12:37:53 110:004 > gri
+12:37:54 110:005 > grid
+12:37:55 110:002 > grid-column: ;
+12:37:56 110:015 > 1
+12:38:08 110:002 > grid
+
+12:38:10 176:015 > 1
+12:38:10 176:002 > grid-c
+12:38:11 176:002 > fe
+12:38:12 175:000 > .fr
+
+12:38:16 170:000 > <
+
+12:38:20 163:002 > g
+12:38:20 163:003 > gr
+12:38:20 163:004 > gri
+12:38:20 163:005 > grid
+12:38:21 163:006 > grid-
+12:38:21 163:007 > grid-c
+12:38:21 163:008 > grid-co
+12:38:21 163:009 > grid-col
+12:38:22 163:002 > grid-column: ;
+12:38:25 163:015 > 2
+12:38:26 163:002 > grid-col
+12:38:38 162:000 > .game-board {
+  grid-column: 1;
+}
+
+.friends {
+  grid-column: 2;
+}
+12:39:37 Document switched to: c:\Users\Chris\tic-tac-toe\public\manifest.json
+----------------------------------------
+12:39:44 Document switched to: c:\Users\Chris\tic-tac-toe\public\robots.txt
+----------------------------------------
+12:39:47 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+12:39:51 Document switched to: c:\Users\Chris\tic-tac-toe\package-lock.json
+----------------------------------------
+12:40:01 Document switched to: c:\Users\Chris\tic-tac-toe\package.json
+----------------------------------------
+12:40:11 Document switched to: c:\Users\Chris\tic-tac-toe\src\setupTests.js
+----------------------------------------
+12:40:13 Document switched to: c:\Users\Chris\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+12:40:17 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.js
+----------------------------------------
+12:41:25 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+12:41:53 Document switched to: c:\Users\Chris\tic-tac-toe\public\index.html
+----------------------------------------
+12:42:48 Document switched to: c:\Users\Chris\tic-tac-toe\src\index.css
+----------------------------------------
+
+12:43:20 154:011 > f
+12:43:20 154:012 > fl
+12:43:20 154:013 > fle
+12:43:20 154:014 > flex
+12:43:30 155:002 > flex-direction: row-reverse
+
+12:43:32 155:029 > ;
+12:43:45 155:021 > ;-
+12:43:46 155:022 > ;-r
+12:43:46 155:023 > ;-re
+12:43:46 155:024 > ;-rev
+12:43:46 155:025 > ;-reve
+12:43:46 155:026 > ;-rever
+12:43:47 155:027 > ;-revers
+12:43:47 155:028 > ;-reverse
+12:48:36 154:000 > display: flex;
+  flex-direction: row-reverse;
+12:49:10 Document switched to: c:\Users\Chris\tic-tac-toe\.vscode\.logs\25-12-01-11-22.txt
+----------------------------------------
