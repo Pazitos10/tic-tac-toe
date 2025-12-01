@@ -1,0 +1,82 @@
+25-12-01 11:41 Session started
+----------------------------------------
+11:41:15 000:000 > > npm list --json
+[error] npm ERR! code ELSPROBLEMS
+npm ERR! missing: react-dom@^18.2.0, required by tictactoe@0.1.0
+npm ERR! missing: react-router-dom@^6.22.2, required by tictactoe@0.1.0
+npm ERR! missing: react-scripts@5.0.1, required by tictactoe@0.1.0
+npm ERR! missing: react@^18.2.0, required by tictactoe@0.1.0
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\Gemma\AppData\Local\npm-cache\_logs\2025-12-01T10_41_15_497Z-debug-0.log
+11:41:15 Document switched to: extension-output-Ionic.ionic-#1-Ionic
+----------------------------------------
+11:41:18 010:000 > > npm list --json
+[error] npm ERR! code ELSPROBLEMS
+npm ERR! missing: react-dom@^18.2.0, required by tictactoe@0.1.0
+npm ERR! missing: react-router-dom@^6.22.2, required by tictactoe@0.1.0
+npm ERR! missing: react-scripts@5.0.1, required by tictactoe@0.1.0
+npm ERR! missing: react@^18.2.0, required by tictactoe@0.1.0
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     C:\Users\Gemma\AppData\Local\npm-cache\_logs\2025-12-01T10_41_17_934Z-debug-0.log
+11:53:27 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+11:53:38 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\README.md
+----------------------------------------
+11:53:55 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+11:54:18 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+11:54:23 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\setupTests.js
+----------------------------------------
+11:54:28 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+11:54:34 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+11:54:50 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+11:54:57 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+11:55:02 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+11:55:09 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\helpers\calculateWinner.js
+----------------------------------------
+11:55:17 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+11:56:44 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+11:56:59 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+11:57:00 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+11:57:57 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+11:58:19 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+11:58:23 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.css
+----------------------------------------
+
+11:58:49 155:002 > o
+11:58:49 155:003 > or
+11:58:49 155:004 > ord
+11:58:50 155:002 > order: ;
+11:58:54 155:009 > l
+11:58:56 155:009 > li
+12:04:22 Document switched to: c:\Users\Gemma\Desktop\tic-tac-toe\src\index.js
+----------------------------------------
+12:04:31 075:012 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+12:04:32 075:012 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+12:04:37 075:012 > />
+12:04:38 074:012 > xIsNext={this.state.xIsNext}
+12:04:38 073:014 > winner={winner}
+12:04:38 072:014 > status={status}
+12:04:38 071:014 > <GameInfo
