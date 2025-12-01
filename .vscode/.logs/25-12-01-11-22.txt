@@ -1206,3 +1206,66 @@
 13:30:13 191:014 > piosiosition: rel
 13:30:13 191:012 > relative
 13:30:14 191:020 > ;
+13:32:12 168:000 > margin-bottom: 40px;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+13:32:20 168:000 > margin-bottom: 40px;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+13:33:30 Document switched to: c:\Users\Chris\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+13:34:28 001:041 > l
+13:34:28 001:042 > lu
+13:34:28 001:043 > luc
+13:34:28 001:044 > luch
+13:34:28 001:045 > lucha
+13:34:28 001:041 > luchador.png
