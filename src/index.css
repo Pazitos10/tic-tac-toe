@@ -153,6 +153,7 @@ h1 {
 
 .game {
   display: grid;
+  
   grid-template-columns: repeat(2, 1fr);
   max-width: 1200px;
   width: 100%;
@@ -326,7 +327,7 @@ h1 {
 }
 
 .title .shadow{
-  background: orange;
+  background: yellow;
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
   width: 100%;
