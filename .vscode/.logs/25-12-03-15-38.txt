@@ -310,3 +310,47 @@
 16:22:34 131:027 > da
 16:22:34 131:028 > dar
 16:22:34 131:029 > dark
+16:24:54 115:000 > .restart{
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.rules{background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+16:26:14 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:26:40 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:26:44 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+
+16:26:58 017:018 > l
+16:26:58 017:019 > lu
+16:26:59 017:020 > luc
+16:27:00 017:021 > luch
+16:27:01 017:022 > lucha
+16:27:01 017:023 > luchad
+16:27:01 017:024 > luchado
+16:27:01 017:025 > luchador
+16:27:09 017:018 > Player2
+
+16:27:17 001:041 > l
+16:27:17 001:042 > lu
+16:27:17 001:043 > luc
+16:27:18 001:041 > luchador.png
