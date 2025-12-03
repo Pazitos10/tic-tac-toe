@@ -1,0 +1,40 @@
+25-11-24 18:37 Session started
+----------------------------------------
+18:37:58 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+18:38:02 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+19:31:25 Document switched to: d:\Downloads\UNI\SEGUNDO\EC\PRAC 2\sitio1\pag1.md.txt
+----------------------------------------
+19:31:29 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+20:06:20 Document switched to: d:\Downloads\UNI\SEGUNDO\EC\PRAC 2\collectionbuilder-gh-main\gemfile
+----------------------------------------
+20:06:37 000:000 > source "https://rubygems.org"
+
+# Esta línea fuerza a usar una versión reciente de Github Pages
+gem "github-pages", "~> 228", group: :jekyll_plugins
+
+# Si tienes Windows o Mac con Ruby 3.0+, necesitas esto para que no de error de servidor
+gem "webrick"
+20:10:36 000:000 > source "https://rubygems.org"
+
+# Usamos Jekyll directo en vez del paquete github-pages para evitar el bloqueo
+gem "jekyll", "~> 3.9"
+
+# ESTA es la línea mágica que arregla el error de Sass (usa versión 2.0+)
+gem "jekyll-sass-converter", "~> 2.0"
+
+# El tema por defecto (si usas otro, avísame)
+gem "minima"
+
+# Plugins esenciales que suelen venir con github-pages
+group :jekyll_plugins do
+  gem "jekyll-feed"
+  gem "jekyll-seo-tag"
+  gem "jekyll-sitemap"
+end
+
+# Necesario para Windows y Mac modernos
+gem "webrick"
+gem "kramdown-parser-gfm"

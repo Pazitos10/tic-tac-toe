@@ -1,0 +1,10 @@
+25-11-24 18:22 Session started
+----------------------------------------
+18:36:13 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\package.json
+----------------------------------------
+18:36:15 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\package-lock.json
+----------------------------------------
+18:36:52 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+18:36:59 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------

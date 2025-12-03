@@ -1,0 +1,38 @@
+25-12-03 15:38 Session started
+----------------------------------------
+15:38:51 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+15:39:53 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+15:41:42 005:000 > "caniuse-lite": "^1.0.30001759",
+15:46:23 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:46:29 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:46:30 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+15:46:33 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:47:44 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+15:48:03 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+15:48:36 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+15:48:44 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+15:48:52 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:48:58 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+15:49:16 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+15:49:19 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+15:49:21 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+15:49:42 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />

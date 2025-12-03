@@ -1,0 +1,24 @@
+25-11-25 10:19 Session started
+----------------------------------------
+10:19:33 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+10:20:52 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+10:45:32 Document switched to: c:\Users\ikera\AppData\Local\Microsoft\Windows\INetCache\IE\EIBQDJ4Q\main[1].c
+----------------------------------------
+10:45:38 Document switched to: c:\Users\ikera\AppData\Local\Microsoft\Windows\INetCache\IE\4J8EAY5C\juego[1].c
+----------------------------------------
+10:45:45 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+10:46:59 Document switched to: d:\Downloads\UNI\SEGUNDO\p1\juego.c
+----------------------------------------
+10:48:36 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+10:49:48 Document switched to: \\wsl.localhost\Ubuntu-20.04\home\kr\segundo\p1\PROYECTO\fainal\juego.c
+----------------------------------------
+10:49:50 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+11:09:13 Document switched to: d:\Downloads\UNI\SEGUNDO\p1\juego.c
+----------------------------------------
+11:30:30 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
