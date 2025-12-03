@@ -67,3 +67,246 @@
 16:00:59 328:018 > yello
 16:00:59 328:019 > yellow
 16:01:00 328:014 > yellow
+16:01:22 328:000 > background: yellow;
+16:02:57 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+16:03:48 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:04:29 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:04:30 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+16:05:23 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:05:24 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+16:05:25 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\setupTests.js
+----------------------------------------
+16:05:26 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\square\Square.js
+----------------------------------------
+16:05:27 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\moves\Moves.js
+----------------------------------------
+16:05:28 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:05:30 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:05:34 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:05:37 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:05:44 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:05:55 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:06:00 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:06:10 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:06:30 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+
+16:06:36 019:080 > R
+16:06:36 019:081 > Re
+16:06:36 019:082 > Reg
+16:06:36 019:083 > Regl
+16:06:37 019:084 > Regla
+16:06:37 019:085 > Reglas
+16:06:42 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:06:51 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:06:59 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:07:12 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:07:23 019:006 > <button className="restart" onClick={() => jumpTo(0)}>
+16:07:32 019:025 > R
+16:07:33 019:026 > Re
+16:07:33 019:027 > Reg
+16:07:33 019:028 > Regl
+16:07:33 019:029 > Regla
+16:07:33 019:030 > Reglas
+16:07:34 019:032 > Reglas d
+16:07:34 019:033 > Reglas de
+16:07:34 019:034 > Reglas del
+16:07:35 019:036 > Reglas del j
+16:07:35 019:037 > Reglas del ju
+16:07:35 019:038 > Reglas del jue
+16:07:35 019:039 > Reglas del jueg
+16:07:35 019:040 > Reglas del juego
+16:07:52 019:058 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:08:01 019:067 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+16:08:04 019:066 > "
+16:08:08 019:122 > ""
+16:08:27 019:080 > ""R
+16:08:28 019:081 > ""Re
+16:08:28 019:082 > ""Reg
+16:08:28 019:083 > ""Regñ
+16:08:29 019:083 > ""Regñl
+16:08:29 019:084 > ""Regñla
+16:08:29 019:085 > ""Regñlas
+16:08:29 019:087 > ""Regñlas d
+16:08:29 019:088 > ""Regñlas de
+16:08:29 019:089 > ""Regñlas del
+16:08:30 019:091 > ""Regñlas del J
+16:08:31 019:091 > ""Regñlas del Jj
+16:08:31 019:092 > ""Regñlas del Jju
+16:08:31 019:093 > ""Regñlas del Jjue
+16:08:31 019:094 > ""Regñlas del Jjueg
+16:08:31 019:095 > ""Regñlas del Jjuego
+
+16:08:36 020:001 > >
+16:09:27 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:09:39 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:10:49 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:10:52 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:10:57 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:11:20 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:11:23 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:11:24 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+16:11:26 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\reportWebVitals.js
+----------------------------------------
+16:11:26 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\setupTests.js
+----------------------------------------
+16:11:33 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:11:38 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:11:39 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:12:16 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:12:29 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:12:54 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:14:43 127:000 > .rules
+16:14:45 127:006 > {}
+16:14:49 127:007 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+16:14:52 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.js
+----------------------------------------
+16:15:09 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+16:15:10 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:15:16 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:16:59 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:17:23 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+16:18:07 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:18:13 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:18:19 020:006 > <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+16:18:23 019:072 > <button>Reglas del juego</button></a>
+16:18:34 019:072 > <button>Reglas del juego</button></a>
+16:18:49 022:006 > <button className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+16:18:54 020:014 > c
+16:18:54 020:015 > cl
+16:18:54 020:016 > cla
+16:18:54 020:017 > clas
+16:18:55 020:018 > class
+16:18:55 020:019 > classM
+16:18:56 020:020 > classMa
+16:18:56 020:019 > classMaM
+16:18:57 020:019 > classMaMN
+16:18:57 020:020 > classMaMNa
+16:18:57 020:021 > classMaMNam
+16:18:57 020:022 > classMaMName
+16:18:59 020:023 > classMaMName=
+16:19:00 020:024 > classMaMName='
+16:19:00 020:024 > classMaMName='"
+16:19:02 020:025 > classMaMName='"r
+16:19:02 020:026 > classMaMName='"ru
+16:19:02 020:027 > classMaMName='"rul
+16:19:02 020:028 > classMaMName='"rule
+16:19:02 020:029 > classMaMName='"rules
+16:19:03 020:030 > classMaMName='"rules"
+16:19:37 020:031 > classMaMName='"rules" Z
+16:19:38 020:031 > classMaMName='"rules" Z>
+16:19:40 020:031 > classMaMName='"rules" Z><
+16:19:54 020:031 > classMaMName='"rules" Z>< Z
+16:19:55 020:031 > classMaMName='"rules" Z>< Z>
+16:20:02 020:032 > classMaMName='"rules" Z>< Z>>
+16:20:03 020:032 > classMaMName='"rules" Z>< Z>><
+16:20:03 020:033 > classMaMName='"rules" Z>< Z>><>
+16:20:04 020:034 > </>
+16:20:05 020:033 > b
+16:20:05 020:034 > bb
+16:20:05 020:035 > bbu
+16:20:06 020:034 > bbuu
+16:20:06 020:035 > bbuut
+16:20:06 020:036 > bbuutt
+16:20:07 020:033 > button
+16:20:21 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\board\Board.js
+----------------------------------------
+16:20:33 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\components\game-info\GameInfo.js
+----------------------------------------
+16:20:52 020:036 > R
+16:20:52 020:037 > Re
+16:20:52 020:038 > Reg
+16:20:53 020:039 > Regp
+16:20:53 020:040 > Regpa
+16:20:53 020:041 > Regpaa
+16:20:53 020:042 > Regpaas
+16:20:54 020:038 > Regpaasl
+16:20:54 020:039 > Regpaasla
+16:20:54 020:040 > Regpaaslas
+16:20:55 020:042 > Regpaaslas d
+16:20:55 020:043 > Regpaaslas de
+16:20:55 020:044 > Regpaaslas del
+16:20:55 020:046 > Regpaaslas del J
+16:20:56 020:047 > Regpaaslas del Ju
+16:20:56 020:048 > Regpaaslas del Jue
+16:20:56 020:049 > Regpaaslas del Jueo
+16:20:56 020:049 > Regpaaslas del Jueog
+16:20:56 020:050 > Regpaaslas del Jueogo
+16:21:03 020:064 > Regpaaslas del Jueogo >
+16:21:17 020:035 > Regpaaslas del Jueogo >g
+16:21:20 Document switched to: d:\Downloads\UNI\CURSO DESARROLLO\tic-tac-toe\src\index.css
+----------------------------------------
+
+16:21:55 130:025 > b
+16:21:55 130:026 > bl
+16:21:56 130:027 > blu
+16:21:56 130:028 > blue
+16:22:07 130:025 > bluel
+16:22:11 130:028 > bluelw
+16:22:12 130:028 > bluelwe
+16:22:13 130:024 > --light-blue
+
+16:22:17 131:024 > -
+16:22:17 131:025 > --
+16:22:19 131:024 > --light-blue
+
+16:22:31 130:026 > d
+16:22:31 130:027 > da
+16:22:31 130:028 > dar
+16:22:32 130:029 > dark
+
+16:22:34 131:026 > d
+16:22:34 131:027 > da
+16:22:34 131:028 > dar
+16:22:34 131:029 > dark
